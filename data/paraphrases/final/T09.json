@@ -1,0 +1,183 @@
+{
+ "target": "T09",
+ "docket": "DEA-2023-0029",
+ "position": "P1",
+ "seed_id": "DEA-2023-0029-23544",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "Back when my home was in the countryside, getting to my doctor took a forty-minute drive, and reaching a specialist took even more time behind the wheel. Were I still out there today, being able to get a prescription through a telehealth appointment could possibly save my life. I ask that you do everything in your power to keep this option open, so that people in rural regions, which are frequently less well-off, can get healthcare equal to what city residents receive.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "I write in support of continued access to medication prescribing through telehealth. I formerly resided in a rural community, where a visit to my physician required a forty-minute drive and a consultation with a specialist required a longer one. Should I still reside in such a place, the ability to receive a prescription by way of a telehealth visit could potentially save my life. I respectfully urge you to take whatever steps you can so that residents of rural and often lower-income areas retain the opportunity to obtain care on par with those living in cities.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "Please keep telehealth prescribing available. I once lived rurally: forty minutes by car to my doctor, more than that to a specialist. If I lived that way now, getting medication prescribed during a telehealth visit could possibly be what saves my life. Do what you can so that people in rural parts of the country, many of them poorer, continue to have the chance at the same healthcare that people in urban areas get.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "As someone who once made a home in a rural area, I know what it is like to drive forty minutes to reach a doctor, and even longer to get in front of a specialist. If that were still my situation, a telehealth visit where medication could be prescribed to me might potentially be life-saving. I am asking you to do whatever is within your reach to let people in rural, frequently poorer stretches of the country keep the opportunity for healthcare that matches what urban residents have.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "I'd like to share a bit of my own history. Previously, I lived somewhere rural, and seeing my doctor meant forty minutes in the car. A specialist was farther still. If I were living like that now, having a medication prescribed through a telehealth visit could end up saving my life. So I'm asking you, please, to do what you're able to so that folks in rural and often poorer areas keep the opportunity to get the same care that people in cities can.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "On the question of prescribing through telehealth, I want to offer my perspective as a former rural resident. Where I lived, the drive to my doctor was forty minutes, and seeing a specialist meant an even longer trip. Were I still in an area like that, being able to have medication prescribed through a telehealth visit could potentially be life-saving for me. I urge you to do what you can to preserve the opportunity for people in rural, often lower-income regions to receive healthcare equal to that of urban residents.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "Please continue allowing medication to be prescribed through telehealth visits. I say this because I once lived in a rural area. My doctor was a forty-minute drive away, and any specialist was a longer drive than that. If I still lived in such a place, getting a prescription over telehealth could potentially save my life. Whatever you can do to keep giving people in rural, often poorer parts of the nation the opportunity for healthcare like that available in urban areas, please do it.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "The distance between a rural home and medical care is something I have lived with. In my former rural community, it took forty minutes of driving to get to the doctor, and specialists were even farther off. If I were living in that kind of place today, the option of having medicine prescribed during a telehealth appointment could possibly be life-saving. I hope you will do what you can so that people in rural and frequently poorer areas continue to have the opportunity for the same healthcare that city dwellers receive.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "Equal access to healthcare for rural and urban residents is what I am asking you to preserve. I once lived in a rural area, and my trips to the doctor meant a forty-minute drive, with a specialist requiring a longer one. If I lived in such an area now, being able to get medication prescribed through a telehealth visit could potentially save my life. Please do what you can to keep allowing people in rural, often poorer areas of this country the opportunity to receive the same care as people in cities.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "My old home was in a rural area. To see my doctor I drove forty minutes; to see a specialist, I drove longer. I think about what it would mean if I still lived somewhere like that, and having medication prescribed to me in a telehealth visit could potentially be life-saving. I ask you to do whatever you can to continue giving people in rural and often poorer parts of the nation the opportunity to receive healthcare equal to what those in urban areas receive.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "A forty-minute drive stood between me and my doctor when I lived in a rural place, and a specialist was even farther away. If I were still in that kind of area, the ability to receive a prescription through a telehealth visit could possibly be life-saving for me. Please do what you are able to so that rural parts of this nation, which are often poorer, continue to have the opportunity to get the same healthcare as people living in urban areas.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "I am commenting as a former rural resident. In that setting, the nearest doctor was forty minutes away by car, and reaching a specialist took longer. Were I living in such an area now, having medication prescribed via a telehealth appointment could potentially save my life. I therefore ask that you do everything you can to keep providing people in rural, frequently poorer parts of the country with the opportunity to obtain the same healthcare available to individuals in urban areas.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "Thinking back to my time in a rural community, I remember that seeing a doctor required a forty-minute drive, and seeing a specialist required a longer one. If that were still my life, the chance to have a medication prescribed during a telehealth visit could potentially be life-saving. I'm asking you to do what you can so that people living in rural and often poorer regions of this nation still have the opportunity to receive healthcare equal to that of people in urban areas.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "Speaking from my own past: I lived in a rural area where the doctor was a forty-minute drive and a specialist was farther. If I still lived in a place like that, getting medication prescribed through telehealth could potentially save my life. Please do what is within your power to keep allowing people in rural parts of the country, many of which are poorer, the opportunity to get the same healthcare as people who live in urban areas. It matters.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "If I still lived where I once did, out in a rural area, the ability to get a prescription through a telehealth visit could potentially be life-saving for me. There, my doctor was forty minutes away by car, and specialists were farther still. I hope you will do all you can to keep allowing people in rural, often poorer areas of the nation the opportunity to have the same healthcare as those living in urban areas.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "Kindly do all you can to keep giving people in rural, often lower-income parts of this nation the opportunity to receive the same healthcare as urban residents. I say this as someone who once lived in a rural area, where I drove forty minutes to see my doctor and longer to see a specialist. If I were still living in such a place, being able to have medication prescribed during a telehealth visit could potentially save my life.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "Before I moved, I lived in a rural area, and a doctor's appointment meant a forty-minute drive. Seeing a specialist meant an even longer one. Were I still living in that kind of place, being able to have medicine prescribed through a telehealth visit could possibly make the difference in saving my life. Please continue to allow people in rural and often poorer parts of the country the opportunity to receive healthcare equal to what people in urban areas receive, in whatever way you can.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "Rural parts of this nation, which are often poorer, should keep the opportunity to receive the same healthcare as urban areas, and I ask you to do what you can to allow that. I once lived in a rural area myself. It took forty minutes of driving to reach my doctor and longer to reach a specialist. If I lived somewhere like that today, the ability to get medication prescribed via telehealth could potentially be life-saving for me.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "Here is why prescribing through telehealth matters to me. I lived in a rural area at one point, and getting to my doctor required a forty-minute drive, while a specialist required an even longer one. If I still lived in an area like that, the ability to have medication prescribed during a telehealth visit could potentially be life-saving. Please do what you can to keep giving people in rural, often poorer parts of this nation the opportunity for healthcare that is the same as what urban residents get.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.675118+00:00"
+}

@@ -1,0 +1,292 @@
+{
+ "rule": [
+  "Eligible positions: at least 40 distinct (distinct_ok) commenters by the step 03 labels, and at least 4 candidate seeds.",
+  "Candidate seed: a distinct_ok comment labeled with that position only, 60-300 words, no scrub placeholder, not on the workplace flag list.",
+  "Targets: per docket, the 4 eligible positions with the most distinct commenters; if none of the 4 is on a side of the rule that has an eligible position, the 4th is replaced by that side's largest.",
+  "Pilot: one target per docket, drawn with random.Random('pilot:DOCKET'). Seed candidates: two per target, drawn with random.Random('seed:DOCKET:POSITION')."
+ ],
+ "targets": [
+  {
+   "target": "T01",
+   "stage": "main",
+   "docket": "DEA-2024-0059",
+   "position": "P1",
+   "position_label": "Supports Schedule III because cannabis has accepted medical uses and helps patients",
+   "side": "supports the rule",
+   "distinct_commenters_ai": 189,
+   "seed_candidates": [
+    "DEA-2024-0059-27166",
+    "DEA-2024-0059-27573"
+   ],
+   "seed_id": "DEA-2024-0059-27166",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T02",
+   "stage": "pilot",
+   "docket": "DEA-2024-0059",
+   "position": "P3",
+   "position_label": "Supports rescheduling because cannabis is safer than alcohol, tobacco, or hard drugs",
+   "side": "supports the rule",
+   "distinct_commenters_ai": 110,
+   "seed_candidates": [
+    "DEA-2024-0059-9121",
+    "DEA-2024-0059-42054"
+   ],
+   "seed_id": "DEA-2024-0059-24023",
+   "confirmed_by_author": "2026-12-10",
+   "rejected_candidates": [
+    {
+     "ids": [
+      "DEA-2024-0059-9121",
+      "DEA-2024-0059-42054"
+     ],
+     "reason": "Both argue for legalization and compare harms, but neither endorses the proposed move to Schedule III.",
+     "by": "author",
+     "date": "2026-12-10"
+    }
+   ],
+   "seed_candidates_round2": [
+    "DEA-2024-0059-17549",
+    "DEA-2024-0059-24023"
+   ],
+   "round2_note": "Round 2 draws only from candidates mentioning rescheduling or Schedule III (regex resched|schedule iii/3/three), after the author's rejection on 2026-12-10.",
+   "author_note": "Explicitly supports rescheduling and gives the writer's view that cannabis is less harmful than alcohol as a reason. The writer names an occupation only."
+  },
+  {
+   "target": "T03",
+   "stage": "main",
+   "docket": "DEA-2024-0059",
+   "position": "P7",
+   "position_label": "Accepts Schedule III as a step but wants full descheduling",
+   "side": "supports the rule",
+   "distinct_commenters_ai": 55,
+   "seed_candidates": [
+    "DEA-2024-0059-0616",
+    "DEA-2024-0059-27648"
+   ],
+   "seed_id": "DEA-2024-0059-27648",
+   "confirmed_by_author": "2026-12-10",
+   "rejected_candidates": [
+    {
+     "ids": [
+      "DEA-2024-0059-14679",
+      "DEA-2024-0059-28515"
+     ],
+     "reason": "A calls for descheduling. B describes the lasting harm of a conviction. Neither endorses rescheduling as a step toward justice.",
+     "by": "author",
+     "date": "2026-12-10"
+    }
+   ],
+   "replaced_position": {
+    "position": "P6",
+    "position_label": "Supports rescheduling as a step toward racial and social justice, including expungement",
+    "side": "supports the rule",
+    "distinct_commenters_ai": 56,
+    "seed_candidates": [
+     "DEA-2024-0059-14679",
+     "DEA-2024-0059-28515"
+    ],
+    "why": "P6 has no remaining candidate that mentions rescheduling; P7 is the next eligible position in this docket by the rule's ordering.",
+    "approved_by_author": "2026-12-10"
+   },
+   "author_note": "Approves the switch to P7. The writer explicitly supports Schedule III as an interim step and calls for full descheduling and regulation like alcohol."
+  },
+  {
+   "target": "T04",
+   "stage": "main",
+   "docket": "DEA-2024-0059",
+   "position": "P8",
+   "position_label": "Rejects Schedule III and demands descheduling instead",
+   "side": "opposes the rule",
+   "distinct_commenters_ai": 56,
+   "seed_candidates": [
+    "DEA-2024-0059-26105",
+    "DEA-2024-0059-31447"
+   ],
+   "seed_id": "DEA-2024-0059-31447",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T05",
+   "stage": "main",
+   "docket": "CMS-2023-0144",
+   "position": "P2",
+   "position_label": "Opposes rule as an unfunded mandate that facilities cannot afford",
+   "side": "opposes the rule",
+   "distinct_commenters_ai": 389,
+   "seed_candidates": [
+    "CMS-2023-0144-29676",
+    "CMS-2023-0144-38794"
+   ],
+   "seed_id": "CMS-2023-0144-38794",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T06",
+   "stage": "main",
+   "docket": "CMS-2023-0144",
+   "position": "P1",
+   "position_label": "Opposes rule: workers do not exist, so staffing targets cannot be met",
+   "side": "opposes the rule",
+   "distinct_commenters_ai": 374,
+   "seed_candidates": [
+    "CMS-2023-0144-7245",
+    "CMS-2023-0144-13153"
+   ],
+   "seed_id": "CMS-2023-0144-13153",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T07",
+   "stage": "main",
+   "docket": "CMS-2023-0144",
+   "position": "P10",
+   "position_label": "Supports rule from frontline experience of understaffing harming residents and workers",
+   "side": "supports the rule",
+   "distinct_commenters_ai": 364,
+   "seed_candidates": [
+    "CMS-2023-0144-8332",
+    "CMS-2023-0144-42285"
+   ],
+   "seed_id": "CMS-2023-0144-42285",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T08",
+   "stage": "pilot",
+   "docket": "CMS-2023-0144",
+   "position": "P4",
+   "position_label": "Asks that LPN/LVN hours count toward the required staffing",
+   "side": "other",
+   "distinct_commenters_ai": 317,
+   "seed_candidates": [
+    "CMS-2023-0144-29433",
+    "CMS-2023-0144-39570"
+   ],
+   "seed_id": "CMS-2023-0144-29433",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T09",
+   "stage": "main",
+   "docket": "DEA-2023-0029",
+   "position": "P1",
+   "position_label": "Opposes rule: in-person visits burden rural, disabled, low-income patients lacking nearby providers",
+   "side": "opposes the rule",
+   "distinct_commenters_ai": 526,
+   "seed_candidates": [
+    "DEA-2023-0029-23544",
+    "DEA-2023-0029-7177"
+   ],
+   "seed_id": "DEA-2023-0029-23544",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T10",
+   "stage": "pilot",
+   "docket": "DEA-2023-0029",
+   "position": "P2",
+   "position_label": "Opposes rule: in-person visits cost patients time, money, and work",
+   "side": "opposes the rule",
+   "distinct_commenters_ai": 365,
+   "seed_candidates": [
+    "DEA-2023-0029-28668",
+    "DEA-2023-0029-41821"
+   ],
+   "seed_id": "DEA-2023-0029-41821",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T11",
+   "stage": "main",
+   "docket": "DEA-2023-0029",
+   "position": "P3",
+   "position_label": "Opposes rule: testosterone therapy for hypogonadism patients would be disrupted",
+   "side": "opposes the rule",
+   "distinct_commenters_ai": 224,
+   "seed_candidates": [
+    "DEA-2023-0029-29769",
+    "DEA-2023-0029-24641"
+   ],
+   "seed_id": "DEA-2023-0029-24641",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T12",
+   "stage": "main",
+   "docket": "DEA-2023-0029",
+   "position": "P5",
+   "position_label": "Opposes rule: ADHD stimulant patients would lose access or face the 50% cap",
+   "side": "opposes the rule",
+   "distinct_commenters_ai": 194,
+   "seed_candidates": [
+    "DEA-2023-0029-39399",
+    "DEA-2023-0029-40213"
+   ],
+   "seed_id": "DEA-2023-0029-39399",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T13",
+   "stage": "main",
+   "docket": "OPM-2025-0004",
+   "position": "P5",
+   "position_label": "Opposes: removes due process and enables arbitrary or retaliatory firing",
+   "side": "opposes the rule",
+   "distinct_commenters_ai": 456,
+   "seed_candidates": [
+    "OPM-2025-0004-22715",
+    "OPM-2025-0004-13735"
+   ],
+   "seed_id": "OPM-2025-0004-22715",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T14",
+   "stage": "pilot",
+   "docket": "OPM-2025-0004",
+   "position": "P4",
+   "position_label": "Opposes: loss of expertise, institutional memory, and continuity from turnover",
+   "side": "opposes the rule",
+   "distinct_commenters_ai": 394,
+   "seed_candidates": [
+    "OPM-2025-0004-34680",
+    "OPM-2025-0004-11157"
+   ],
+   "seed_id": "OPM-2025-0004-34680",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T15",
+   "stage": "main",
+   "docket": "OPM-2025-0004",
+   "position": "P1",
+   "position_label": "Opposes: rule revives spoils system and political patronage",
+   "side": "opposes the rule",
+   "distinct_commenters_ai": 388,
+   "seed_candidates": [
+    "OPM-2025-0004-6306",
+    "OPM-2025-0004-9119"
+   ],
+   "seed_id": "OPM-2025-0004-6306",
+   "confirmed_by_author": "2026-12-10"
+  },
+  {
+   "target": "T16",
+   "stage": "main",
+   "docket": "OPM-2025-0004",
+   "position": "P2",
+   "position_label": "Opposes: rule creates loyalty test to the President over the Constitution",
+   "side": "opposes the rule",
+   "distinct_commenters_ai": 344,
+   "seed_candidates": [
+    "OPM-2025-0004-19633",
+    "OPM-2025-0004-11259"
+   ],
+   "seed_id": "OPM-2025-0004-11259",
+   "confirmed_by_author": "2026-12-10"
+  }
+ ],
+ "rule_approved_by_author": "2026-12-10"
+}

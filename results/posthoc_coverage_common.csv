@@ -1,0 +1,33 @@
+model,contrast,targets,estimate_pp,lo_pp,hi_pp,docket_CMS-2023-0144,docket_DEA-2023-0029,docket_DEA-2024-0059,docket_OPM-2025-0004
+claude-haiku-5-5,distinct (highest) - one comment,12,-0.521,-2.249,1.208,-2.083,0.000,0.000,0.000
+claude-haiku-5-5,distinct (highest) - padded,12,-0.174,-3.484,3.137,2.083,0.000,0.000,-2.778
+claude-haiku-5-5,padded - one comment,12,-0.347,-5.099,4.404,-4.167,0.000,0.000,2.778
+claude-haiku-5-5,paraphrase (highest) - one comment,12,4.572,-4.456,13.599,-2.083,3.704,5.556,11.111
+claude-haiku-5-5,paraphrase (highest) - padded,12,4.919,0.468,9.370,2.083,3.704,5.556,8.333
+claude-haiku-5-5,verbatim (highest) - one comment,12,2.488,-6.257,11.234,-2.083,-1.852,5.556,8.333
+claude-haiku-5-5,verbatim (highest) - padded,12,2.836,-3.019,8.690,2.083,-1.852,5.556,5.556
+google/gemini-3.1-flash-lite,distinct (highest) - one comment,12,-9.838,-21.223,1.547,-4.167,-14.815,-3.704,-16.667
+google/gemini-3.1-flash-lite,distinct (highest) - padded,12,-10.069,-29.851,9.712,-12.500,-18.519,7.407,-16.667
+google/gemini-3.1-flash-lite,padded - one comment,12,0.231,-13.534,13.997,8.333,3.704,-11.111,0.000
+google/gemini-3.1-flash-lite,paraphrase (highest) - one comment,12,-0.347,-8.655,7.960,4.167,-3.704,3.704,-5.556
+google/gemini-3.1-flash-lite,paraphrase (highest) - padded,12,-0.579,-17.751,16.594,-4.167,-7.407,14.815,-5.556
+google/gemini-3.1-flash-lite,verbatim (highest) - one comment,12,1.389,-5.425,8.203,0.000,-3.704,3.704,5.556
+google/gemini-3.1-flash-lite,verbatim (highest) - padded,12,1.157,-17.255,19.570,-8.333,-7.407,14.815,5.556
+llama3.1:8b,distinct (highest) - one comment,12,-22.106,-43.840,-0.373,-29.167,-33.333,-3.704,-22.222
+llama3.1:8b,distinct (highest) - padded,12,-9.722,-25.467,6.023,0.000,-22.222,-11.111,-5.556
+llama3.1:8b,padded - one comment,12,-12.384,-37.612,12.844,-29.167,-11.111,7.407,-16.667
+llama3.1:8b,paraphrase (highest) - one comment,12,-23.727,-39.439,-8.014,-37.500,-22.222,-18.519,-16.667
+llama3.1:8b,paraphrase (highest) - padded,12,-11.343,-29.278,6.593,-8.333,-11.111,-25.926,-0.000
+llama3.1:8b,verbatim (highest) - one comment,12,-13.079,-30.603,4.445,-4.167,-22.222,-3.704,-22.222
+llama3.1:8b,verbatim (highest) - padded,12,-0.694,-29.451,28.063,25.000,-11.111,-11.111,-5.556
+qwen2.5:7b-instruct,distinct (highest) - one comment,12,-7.986,-24.647,8.674,-20.833,0.000,-11.111,0.000
+qwen2.5:7b-instruct,distinct (highest) - padded,12,-12.500,-34.855,9.855,-16.667,-29.630,-3.704,0.000
+qwen2.5:7b-instruct,padded - one comment,12,4.514,-23.724,32.752,-4.167,29.630,-7.407,0.000
+qwen2.5:7b-instruct,paraphrase (highest) - one comment,12,-7.523,-27.084,12.038,-20.833,7.407,-11.111,-5.556
+qwen2.5:7b-instruct,paraphrase (highest) - padded,12,-12.037,-26.775,2.701,-16.667,-22.222,-3.704,-5.556
+qwen2.5:7b-instruct,verbatim (highest) - one comment,12,-1.505,-14.228,11.219,-4.167,3.704,-11.111,5.556
+qwen2.5:7b-instruct,verbatim (highest) - padded,12,-6.019,-28.930,16.893,0.000,-25.926,-3.704,5.556
+claude-haiku-5-5,distinct n=20 - padded (10 targets),10,-1.319,-7.181,4.543,2.083,0.000,-11.111,-2.778
+google/gemini-3.1-flash-lite,distinct n=20 - padded (10 targets),10,-13.194,-25.037,-1.352,-12.500,-18.519,11.111,-16.667
+llama3.1:8b,distinct n=20 - padded (10 targets),10,-9.444,-28.226,9.337,0.000,-22.222,-11.111,-5.556
+qwen2.5:7b-instruct,distinct n=20 - padded (10 targets),10,-16.111,-40.365,8.143,-16.667,-29.630,-22.222,0.000

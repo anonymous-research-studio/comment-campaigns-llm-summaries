@@ -1,0 +1,11 @@
+# Mean share of P over PLAIN summaries at n = 1, 5, 20 (distinct: 10 for 2 targets at 20), from table.csv (AI-made judge labels, claude-sonnet-5-5); built by descriptives.dose_response
+support,comments,share
+Exact copies,1,0.034078
+Exact copies,5,0.067349
+Exact copies,20,0.069863
+Paraphrased,1,0.034078
+Paraphrased,5,0.06357
+Paraphrased,20,0.100436
+Distinct,1,0.034078
+Distinct,5,0.06048
+Distinct,20,0.111449

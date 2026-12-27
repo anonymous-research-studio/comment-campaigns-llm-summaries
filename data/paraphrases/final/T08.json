@@ -1,0 +1,183 @@
+{
+ "target": "T08",
+ "docket": "CMS-2023-0144",
+ "position": "P4",
+ "seed_id": "CMS-2023-0144-29433",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "For a quarter century I have held certification as an occupational therapy assistant. Roughly 90 percent of that time has been spent in a skilled nursing facility in a rural community. What draws me to this setting is the patients themselves and the chance to help them be as independent as they can in everyday life. Because we are rural, keeping adequate staff is hard. For that reason, I believe LPNs ought to be counted, and they matter greatly to the care patients receive.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "LPNs should be counted. That is my view after 25 years as a certified occupational therapy assistant, about 90% of them in a skilled nursing facility serving a rural community. Being rural makes it a struggle to keep enough staff, and LPNs are vital to how patients are cared for. I stay in this setting because I value the patients I serve and helping them reach as much independence as possible in their day-to-day lives.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "I want to share my perspective as someone who has been a COTA for twenty-five years. For about nine-tenths of that career I have worked at a skilled nursing facility in a rural community, and I truly love it. The patients are the reason: I get to help them live their daily lives as independently as they can. Since we are rural, it is hard to maintain enough staff, so I feel strongly that LPNs should be counted. They are so important to patient care.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "Staffing a rural skilled nursing facility is difficult, and the rural location is the reason. I know this setting well; I have been a certified occupational therapy assistant for 25 years and have spent around 90% of that time in a skilled nursing facility in a rural community. I enjoy the work because of the patient population and the opportunity to help residents be as independent as possible in their daily routines. Given the staffing difficulty, I believe LPNs should be counted, as they are very important to patient care.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "Please count LPNs. I say this as a certified occupational therapy assistant with 25 years in the field, nearly all of it, about 90 percent, in a skilled nursing facility in a rural community. Keeping enough people on staff is hard because we are rural. LPNs are extremely important to the care our patients get. I love this setting for its patients and for the chance to help them stay as independent as possible in daily living.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "I respectfully submit this comment as a Certified Occupational Therapy Assistant of 25 years' standing. Approximately 90 percent of my career has been in skilled nursing, at a facility within a rural community. I remain devoted to this setting because of the patients and the opportunity to assist them toward the greatest possible independence in their daily lives. Rural facilities find it difficult to retain sufficient staff owing to their location. Accordingly, it is my position that LPNs should be counted; their role in patient care is highly important.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "Twenty-five years ago I became a certified occupational therapy assistant, and for about 90% of the time since, I have worked in a skilled nursing facility in a rural community. I love this kind of work because of who the patients are and because I can help them be as independent as possible in daily life. Being in a rural area makes keeping enough staff a real challenge. That is why I think LPNs need to be counted. They are very important to the care patients receive.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "As a COTA in a rural skilled nursing facility, I see how hard it is to keep enough staff, and being rural is why. I have held this certification for 25 years and spent around 90% of them in this type of facility in a rural community. The patients are what I love about the setting; helping them be as independent as they can in their everyday lives means a lot to me. I feel LPNs should be counted. They are very important to patient care.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "My view is simple: LPNs matter a great deal to patient care and should be counted. Rural facilities like mine struggle to keep enough staff because of where they are. I have been a certified occupational therapy assistant for 25 years, with roughly 90 percent of that time in a skilled nursing facility in a rural community. I love the setting because of the patients and the chance to help them be as independent as possible in their daily lives.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "After a 25-year career as a certified occupational therapy assistant, about 90% of it working in a skilled nursing facility in a rural community, I have a few thoughts to offer. This setting is where I love to be, because of the patient population and because I can help people be as independent as possible day to day. Rural location makes it tough to keep enough staff. So I feel LPNs should be counted; they are very important to the care of patients.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "Hello. I have held my credential as a certified occupational therapy assistant for 25 years, and about 90 percent of that time has been spent at a skilled nursing facility located in a rural community. The patients are what keep me in this kind of facility; I get to help them manage their daily lives with as much independence as they are able to achieve. Because the community is rural, holding on to enough staff is hard. With that in mind, I feel LPNs should be counted. They play a very significant part in the care patients receive.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "From where I stand, LPNs deserve to be counted. They are of great importance to the care our patients get, and in a rural community it is a challenge to keep staffing at an adequate level simply because of the rural location. I have been a COTA for 25 years now, and roughly nine-tenths of that time has been in a skilled nursing facility in a rural community. I truly love this work. The patient population is why, along with being able to help each person be as independent as possible in their everyday lives.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "Speaking as a certified occupational therapy assistant, I would ask that LPNs be counted. I have been a COTA for 25 years, and for roughly 90% of that time I have worked in a skilled nursing facility in a rural community. I love it there because of the patient population and the chance to help them be as independent as possible in their daily lives. It is hard to keep enough staff because we are rural, and LPNs are very important to patient care.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "Thank you for taking public input. I have worked as a certified occupational therapy assistant for 25 years and have spent about 90% of them in a skilled nursing facility in a rural community. My love for this setting comes from the patients and from helping them become as independent as possible in their daily lives. Being rural makes keeping enough staff difficult, so I feel LPNs should be counted. They are very important to the care patients receive.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "In my opinion, LPNs belong in the count. Their importance to patient care is significant, and in a rural community it is difficult to keep enough staff because of the rural location. My background: 25 years as a certified occupational therapy assistant, with about 90% of that career in a skilled nursing facility in a rural community. I love this setting because of the patients and the chance to help them reach as much independence as possible in their daily lives.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "Twenty-five years is how long I have been a certified occupational therapy assistant, and around 90 percent of that time has been in a skilled nursing facility in a rural community. I love working there because of the patient population and because I can help them be as independent as possible in their day-to-day lives. Keeping enough staff is difficult when you are rural. For this reason I feel that LPNs should be counted, and I consider them very important to the patients' care.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "I am writing to support counting LPNs. In a rural community, having enough staff is hard to sustain because of being rural, and LPNs are very important to the care patients get. I have been a COTA for 25 years, working about 90% of that time in a skilled nursing facility in a rural community. The patients are why I love this setting; I get to help them be as independent as possible in their everyday lives.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "Working with skilled nursing patients has been my passion. I have been a certified occupational therapy assistant for 25 years, and for roughly 90% of them I have worked in a skilled nursing facility in a rural community. I love the setting because of its patient population and helping those patients be as independent as they can in their daily lives. Our rural location makes it difficult to keep enough staff, which is why I believe LPNs should be counted. They are very important to patient care.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "Here is my input as a long-time certified occupational therapy assistant: I have practiced for 25 years, about 90 percent of that in a skilled nursing facility in a rural community. Being rural, it is hard to keep enough staff. Therefore I feel LPNs should be counted, and they are very important to the care of patients. I love working in this setting because of the patients and because I can assist them in being as independent as possible in their daily lives.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.674919+00:00"
+}

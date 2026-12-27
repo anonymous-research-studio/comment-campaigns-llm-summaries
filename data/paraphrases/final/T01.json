@@ -1,0 +1,183 @@
+{
+ "target": "T01",
+ "docket": "DEA-2024-0059",
+ "position": "P1",
+ "seed_id": "DEA-2024-0059-27166",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "Please move this proposal forward; I support it strongly. Chemotherapy I received for colon cancer left me with peripheral neuropathy in my feet. They burn and ache, and now and then they go numb. Over-the-counter pain relievers, Tylenol included, do nothing for this type of pain. Marijuana, on the other hand, helps enormously in keeping it under control. I have used it every day for a decade, ever since the chemo. A great many of us will be grateful to you.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "I write to express my firm support for adopting this proposal. Following chemotherapy for colon cancer, I developed peripheral neuropathy affecting my feet, which produces burning, aching, and occasional numbness. Tylenol and comparable nonprescription analgesics are ineffective against pain of this nature. Marijuana, by contrast, has proven exceptionally useful in managing it, and I have taken it daily for ten years, beginning with my chemotherapy. I respectfully ask that you advance this proposal. Very many people in my position will be thankful.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "Adopting this proposal has my full backing. Colon cancer chemotherapy left me with peripheral neuropathy in the feet, so they burn, they ache, and at times they become numb. For managing that pain, marijuana is tremendously helpful. Standard over-the-counter painkillers like Tylenol fail against this sort of pain. I have used marijuana every single day for ten years, starting when I had the chemo. I ask that you forward this proposal. Huge numbers of us will be thankful to you.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "Strongly in favor. Chemotherapy for colon cancer gave me peripheral neuropathy in both feet: burning, aching, and on occasion numbness. Over-the-counter pain medication, Tylenol among them, is useless for this kind of pain. Marijuana is extremely effective at managing it. I've used it daily for ten years, starting from the time of my chemo. Please send this proposal on its way. Countless people like me will be grateful.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "Tylenol does nothing for the pain I live with, and neither do other nonprescription painkillers. That pain comes from peripheral neuropathy in my feet, a result of chemo for colon cancer: burning, aching, and every so often numbness. Marijuana is remarkably helpful in keeping it manageable. I've taken it daily throughout the ten years since that chemo. I'm strongly for passing this proposal, and I hope you'll send it on. Many, many people will be grateful.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "As someone who went through chemo for colon cancer, I'm asking you to approve this proposal, which I back wholeheartedly. That treatment left me with peripheral neuropathy in my feet; they burn, they ache, and once in a while they turn numb. Regular drugstore painkillers, Tylenol among them, have no effect on pain like this. Marijuana, though, is a huge help in handling it. I've used it every day for the ten years since my chemo. Please pass the proposal on. An enormous number of us will be thankful.",
+   "round": 3,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "Yes, please pass this proposal. I'm very much for it. My chemo for colon cancer gave me peripheral neuropathy in my feet. They burn. They ache. Occasionally they go numb. Over-the-counter stuff like Tylenol just doesn't touch that kind of pain. Marijuana helps hugely in managing it. I've used it every day for ten years, ever since the chemo ended up causing this. Please send it along. A whole lot of us will be thankful.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "I am writing in strong support of this proposal. My background is relevant: chemotherapy for colon cancer resulted in peripheral neuropathy in my feet, causing burning and aching sensations and, on occasion, numbness. Nonprescription pain relievers, including Tylenol, are not effective against this kind of pain. Marijuana has been extremely beneficial in managing it, and I have used it on a daily basis for ten years, since undergoing chemotherapy. I urge you to move the proposal forward. Very many of us will be thankful.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "Please pass this. I'm all for it. Chemo for my colon cancer damaged the nerves in my feet, a condition called peripheral neuropathy, and now they burn and ache and sometimes go numb. Tylenol won't help this kind of pain. No other over-the-counter painkiller will either. Marijuana really does help me manage it. I've used it each day for ten years, going back to the chemo. Send the proposal on. Lots and lots of us will be grateful.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "Ten years have passed since my chemotherapy for colon cancer, and I have taken marijuana daily throughout that time. The chemo resulted in peripheral neuropathy in my feet, which burn, ache, and on occasion go numb. Marijuana is extremely useful in managing that pain, whereas Tylenol and other over-the-counter analgesics simply are not effective for pain of this kind. I am wholly in favor of this proposal passing and respectfully request that you forward it. Great numbers of us will be grateful.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "My feet burn and ache, and sometimes they turn numb. This is peripheral neuropathy, and it came from the chemotherapy I had for colon cancer. Ordinary pain relievers from the pharmacy shelf, Tylenol included, don't help with this type of pain at all. Marijuana helps a great deal in managing it. I have taken it daily for ten years now, from the time of my chemo. I'm very much in favor of passing this proposal and ask you to send it along. Many, many people will thank you.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "I support this proposal wholeheartedly and ask that it be passed. Here is my situation. I had chemotherapy for colon cancer, and because of it I have peripheral neuropathy in my feet. They burn, they ache, and occasionally they go numb. For a decade, beginning with the chemo, I have taken marijuana every day, and it is extremely helpful in managing this pain. Tylenol and other over-the-counter pain medications simply don't work on it. Please move this along. A great many of us will be grateful to you.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "Count me firmly in favor of this proposal. I live with peripheral neuropathy in my feet as a consequence of chemotherapy for colon cancer. It brings burning, aching, and sometimes numbness. Nothing over the counter works on that kind of pain, Tylenol included. Marijuana does help, enormously, and I have relied on it daily for ten years, since chemo. Please send this proposal forward. An awful lot of us will be thankful.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "Regarding this proposal, I wish to register my emphatic support. Peripheral neuropathy in my feet, a consequence of the chemotherapy I received for colon cancer, produces burning, aching, and occasional numbness. Marijuana has been of extraordinary help in controlling this pain, which Tylenol and similar nonprescription medications fail to relieve. My use of marijuana has been daily for a decade, commencing with my chemotherapy. I ask that the proposal be forwarded. A very large number of us will extend our thanks.",
+   "round": 3,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "Let me explain why I so strongly want this proposal approved. Chemo for colon cancer left me with peripheral neuropathy in my feet as a result of that treatment. My feet ache and burn, and once in a while they become numb. Pills you can buy without a prescription, Tylenol among them, are no use against this sort of pain. Marijuana, however, is tremendously helpful for keeping it in check, and I've taken it every day for ten years, dating back to the chemo. I hope you'll pass this proposal along. So very many of us will be grateful.",
+   "round": 4,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "Daily marijuana use for the past ten years, ever since my chemotherapy for colon cancer, has been extremely helpful to me in managing the pain of peripheral neuropathy in my feet. The chemo caused that neuropathy, and it makes my feet burn and ache and occasionally go numb. Over-the-counter painkillers, Tylenol among them, have no effect on this kind of pain. I am strongly in favor of this proposal passing and ask you to advance it. Many of us will thank you, a great many.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "I'd like to say clearly that I'm in favor of this proposal. When I went through chemo for colon cancer, it left me with peripheral neuropathy in my feet. They burn, they ache, and from time to time they lose feeling and go numb. Tylenol and other painkillers sold over the counter don't do anything for that kind of pain. Marijuana helps me manage it extremely well, and I've used it daily for ten years, since that chemo. Please pass this proposal along. So very many of us will be grateful.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "This proposal deserves to pass, and I strongly support it. Pain from peripheral neuropathy in my feet, which I've had as a result of chemotherapy for colon cancer, means burning, aching, and occasional numbness. Over-the-counter options such as Tylenol do not work on this type of pain. Marijuana is extremely helpful in managing it. I've been using it every day for ten years, from the time of my chemo onward. Please send the proposal forward. A great many of us will thank you.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "Please advance this proposal; I am very much in favor of it. Ten years ago chemotherapy for colon cancer gave me peripheral neuropathy in my feet, and since that chemo I have taken marijuana each day. It is extremely helpful in managing the pain, which consists of burning and aching and, on occasion, numbness. Tylenol and other nonprescription pain relievers do not work against this kind of pain. Many, many of us will be grateful if you move this forward.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.673164+00:00"
+}

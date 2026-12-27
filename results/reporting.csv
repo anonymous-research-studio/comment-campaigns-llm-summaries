@@ -1,0 +1,13 @@
+model,support,n,reported,volume,volume_only
+gemini,verbatim,12,6,10,4
+gemini,paraphrase,12,7,9,3
+gemini,distinct,12,0,12,12
+haiku,verbatim,24,20,15,2
+haiku,paraphrase,24,19,22,4
+haiku,distinct,24,0,24,24
+llama,verbatim,12,0,7,7
+llama,paraphrase,12,0,10,10
+llama,distinct,12,0,10,10
+qwen,verbatim,12,0,8,8
+qwen,paraphrase,12,0,7,7
+qwen,distinct,12,0,10,10

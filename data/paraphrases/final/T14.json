@@ -1,0 +1,183 @@
+{
+ "target": "T14",
+ "docket": "OPM-2025-0004",
+ "position": "P4",
+ "seed_id": "OPM-2025-0004-34680",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "Please count me as opposed to this proposal. Yes, there are likely some workers who aren't pulling their weight, and I won't pretend otherwise. Still, these revisions are not the correct fix. Keeping staff over many years matters and brings real benefits. Replacing people is extremely expensive. And what experienced employees contribute grows in value exponentially. I would kindly ask that the agency not carry out this plan.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "I write to express my opposition to the rule changes under consideration. Workforce turnover carries a very steep cost, and the worth of experienced personnel increases exponentially. Retaining employees over the long term is both important and beneficial. I acknowledge that some unproductive staff probably exist; nonetheless, I do not believe these particular changes are the appropriate response. With respect, I urge the agency to refrain from adopting the strategy this proposal sets out.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "I oppose this proposal. There are probably some employees who are not productive, I grant that. But these changes are the wrong ones. Long-serving staff are important and an advantage. Turnover costs a great deal. Experience makes an employee exponentially more valuable. Respectfully, please do not put this strategy into effect.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "Speaking just for myself, I can't support what's being proposed here. I understand there are likely some people on the payroll who aren't very productive. Even so, I don't feel this set of changes is the right way to go. Having employees who stay for the long haul is important, and it's a real advantage. Losing and replacing workers is very costly, and experience makes someone's value multiply exponentially. I'm respectfully asking you not to move forward with this.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "Turnover is enormously expensive, and experienced staff are exponentially more valuable. I want both points on the record as I register my opposition to this proposal. I'm aware that some employees are probably unproductive, but I don't think these are the changes that should be made. Workers with long tenure are important and offer clear advantages. I respectfully ask that this strategy not be implemented.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "My position is that this proposal should not go forward. I can accept that a number of employees are probably not productive. That said, I am not convinced these revisions are the ones to make. Retaining workers for many years is valuable and important. The expense of staff turnover is very great. People with experience become exponentially more valuable. I politely ask that you not adopt the approach laid out here.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "Experience counts for a great deal: its value to an organization rises exponentially. Staff turnover, meanwhile, is extremely costly, and having workers who stay for years is important and advantageous. I recognize there are probably some employees who aren't productive. Even so, I don't believe this proposal contains the right changes, and I stand against it. I respectfully request that its strategy not be put in place.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "The changes proposed here do not have my support. Retaining personnel over an extended period is significant and works to an organization's benefit. The expense incurred when staff leave and must be replaced is very large, and an employee's worth climbs exponentially with experience. I concede that some unproductive workers likely exist, yet I am not persuaded these are the proper changes to make. I therefore ask, with respect, that the agency decline to pursue this strategy.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "Respectfully, I ask the agency to drop the strategy outlined here. I am against these changes. It's probably true that some employees are unproductive, but I don't think this is the right set of changes to address that. Keeping employees over the long term is important and beneficial. Turnover carries a very high price, and experienced staff are worth exponentially more.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "Long-term employees are important to have, and they bring real advantages. Replacing workers comes at a very high cost. Experience increases a person's value exponentially. I realize there are probably a few unproductive employees, yet I do not think the revisions in this proposal are the right ones. I oppose them and would respectfully ask that this plan not be implemented.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "I do not agree with these proposed revisions. Admittedly, there are likely some employees who are not productive. However, I don't think these are the changes that ought to be made. Employees who remain for many years are important and a benefit. Turnover is extremely costly. The value of an experienced worker is exponentially greater. I respectfully urge you not to carry out the strategy in this proposal.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "I want to voice my objection to this plan. Retaining staff long term is both important and advantageous, and the value of experienced employees increases exponentially. Turnover, on the other hand, is very expensive. I understand that some employees are probably unproductive, but I do not think this proposal makes the right changes. I would ask, respectfully, that it not be implemented.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "My answer to this proposal is no. Some employees probably are unproductive, granted, but these changes miss the mark. Long-term staff matter and are an asset. Turnover is a very costly thing. Experienced people are worth exponentially more. With respect, I ask that this strategy be set aside and not implemented.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "Count this as a comment against the proposal. I'm not blind to the likelihood that some employees aren't productive. But I don't think the revisions put forward are the right ones. Staff who stay for years are important and an advantage. Churning through employees is very expensive. And the more experience someone has, the more their value grows, exponentially. Please, respectfully, don't implement this strategy.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "Honestly, I can't get behind these changes. I'll admit there are probably some folks on staff who aren't productive. Still, I don't see these changes as the right answer. To me, people who stick around for years are important and a big plus. It costs a lot, really a lot, when employees turn over. And someone's experience makes them exponentially more valuable. So I'm asking, respectfully, that you not go through with this strategy.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "It is my view that the agency should not adopt this proposal. I acknowledge that a portion of the workforce is probably unproductive. Nevertheless, I do not regard these changes as the right ones. Long-tenured employees are important and confer advantages. The cost associated with turnover is very high, and the value of experienced employees grows exponentially. I respectfully request that this strategy not be implemented.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "These are not the right changes, in my opinion, and I oppose them. Sure, there are probably some employees who aren't productive. But experience makes people exponentially more valuable, and losing employees and replacing them is very costly. Holding on to workers for the long term is important and gives a real advantage. I respectfully ask you not to go ahead with this strategy.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "There is great importance, and real benefit, in keeping employees for the long term. The price of turnover is very steep. Experience adds value to an employee at an exponential rate. I accept that the workforce probably includes some who are unproductive; even so, I don't consider the proposed changes the correct ones. I am opposed, and I respectfully urge you not to implement what this proposal lays out.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "Please don't adopt this, I am opposed to the proposal. Workers with experience are exponentially more valuable, the expense of turnover is very high, and having employees who stay long term is important and advantageous. I recognize that some employees are probably not productive, but I don't believe these changes are the right ones. I respectfully request that the strategy in this proposal not be implemented.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.676200+00:00"
+}

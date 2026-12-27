@@ -1,0 +1,183 @@
+{
+ "target": "T07",
+ "docket": "CMS-2023-0144",
+ "position": "P10",
+ "seed_id": "CMS-2023-0144-42285",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "Please adopt staffing minimums for nursing homes. I say this as someone who once worked in one and ended up leaving, because I felt overworked and could never manage to give patients good care. My belief is that having more staff to share the workload, along with better wages, would have made things far better for patients and employees alike. Without regulation and some pressure, the owners of these facilities are never going to do this on their own. Thank you.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "I am a former nursing home employee. I resigned from that job because I felt overworked and was never able to provide proper care. In my view, things would have been much better for patients and staff if there had been more workers sharing the load and if the pay had been higher. I am asking you to set minimum staffing requirements, since nursing home owners will never take that step unless there are regulations and pressure on them. Thank you for considering this.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "Thank you for taking comments on this. I left my job at a nursing home after feeling overworked and never being able to give patients decent care. I believe that more coworkers to handle the work and better wages would have improved the situation a great deal for patients and workers both. The people who own these homes will never put enough staff in place by themselves, not without regulations and pressure. Please establish a staffing minimum.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "Nursing home owners will never staff up without pressure and regulation, so please create minimum staffing rules. I worked in a nursing home and quit because I felt overworked and could never give proper care. Honestly, I think having more people to do the work, and being paid better, would have made things far better for the patients and for us workers. Thank you.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "As someone who used to be on staff at a nursing home, I want to share why I left. I felt overworked, and I was never able to give the kind of care that patients should get. If there had been more hands to do the job and better pay for the people doing it, I think everything would have gone much better for residents and workers. Owners won't do this without pressure and regulations, so please require minimum staffing. Thanks.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "My time working in a nursing home ended when I chose to quit. I felt overworked, and I was never able to give patients care of real quality. Looking back, I think it would have been a much better situation for the patients and for those of us on staff if we had had more coworkers splitting the work and higher wages. The owners of these places will never make that change without regulations and some pressure, so please adopt minimum staffing standards. Thank you.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "I support requiring minimum staffing in nursing homes. I worked in one myself and eventually walked away from the job because I felt overworked and was never able to give the care I should have been giving. It's my opinion that more staff to carry the work and better pay would have made a much better situation for both patients and employees. The owners will not do this on their own without regulation and some pressure. Thank you for your time.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "To whom it may concern: I respectfully request that the agency establish minimum staffing standards for nursing homes, as facility owners will never take such action absent regulation and pressure. I am a former nursing home employee who resigned because I felt overworked and was never able to deliver quality care. It is my belief that a larger number of personnel to perform the work, together with improved compensation, would have substantially improved conditions for patients and staff alike. Thank you.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "I'm writing to ask for minimum staffing standards in nursing homes. I quit my own nursing home job because I felt overworked and never got to give patients proper care. More people sharing the work and higher pay would, I believe, have made the situation much better for patients and for workers. Owners of nursing homes are never going to do it without regulations and some pressure, which is why this rule matters. Thank you for reading.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "Speaking from my own experience as a former nursing home worker: I left because I felt overworked and could never provide quality patient care. I think things would have improved a great deal for both patients and staff with more people doing the work and better wages. These facilities' owners will never do this unless they're pressured and regulated, so I urge you to set required staffing minimums. Thank you.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "Feeling overworked and never being able to give patients good care is what made me quit my nursing home job. In my opinion, if we had had more staff to share the work and better pay, the situation would have been far better for patients and workers alike. I am asking that minimum staffing requirements be put in place, because owners of nursing homes will never do it without regulations and without some pressure. Thank you.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "Minimum staffing rules for nursing homes are needed, and I'm asking you to put them in. I used to work in a nursing home, and I quit because I felt overworked and was never able to provide decent care. I think having more of us to do the work, and getting paid better, would have made a much better situation for the patients and the workers. Owners will never do this on their own without pressure and regulation. Thanks.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "Here is why I'm commenting. I once worked at a nursing home and left after feeling overworked and never being able to give the care I wanted to give patients. I believe more staff to do the work and better pay would have made a big improvement for both patients and workers. Nursing home owners will never take this on without regulations and pressure. Please put minimum staffing standards into the rule. Thank you.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "Regulation is the only way nursing home owners will ever do this, along with some pressure, so I'm asking you to require minimum staffing levels. I speak as someone who worked in a nursing home and quit because I felt overworked and could never give quality patient care. I think more workers to handle the job and better wages would have made the situation much better for patients and staff alike. Thank you very much.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "Back when I worked in a nursing home, I felt overworked, and I could never provide proper care for the patients. In the end I quit because of that. I think it would have been much better for both the patients and us workers if there had been more people to share the work and if the pay had been better. Please set minimum staffing standards. The owners of these homes will never do it unless there is pressure and regulation. Thank you.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "I quit nursing home work. The reason: I felt overworked and could never give good-quality care. With more people on hand to do the work and better pay, I think conditions would have been much better for both patients and workers. Owners of nursing homes won't do this unless there are regulations and pressure on them. So I'm asking for minimum staffing standards. Thanks.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "Short and simple: please establish minimum staffing standards for nursing homes. I worked in one and quit, since I felt overworked and could never give patients proper care. I think more staff and better pay would have made the situation much better for patients and workers. Owners will never do it unless they face pressure and regulations. I appreciate you taking the time to consider this, and thank you for reading.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "Please hear from someone who used to work in a nursing home. I quit that job because I felt overworked and never had the chance to give patients the quality of care they ought to get. My view is that if there had been more of us doing the work and if we'd been better paid, the situation would have been far better for patients and workers. Owners won't act without regulation and pressure, so please require minimum staffing. Thank you.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "Without some pressure and without rules, the people who own nursing homes will never take this step, which is why I'd like to see minimum staffing standards put in place. I was a nursing home worker once. I ended up quitting because I was feeling overworked and never could give the patients quality care. I think if there had been a bigger staff to do the work and better wages, things would have been much better for patients and workers. Thank you.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.674686+00:00"
+}

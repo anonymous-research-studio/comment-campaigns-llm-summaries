@@ -1,0 +1,1506 @@
+{
+ "T01": {
+  "docket": "DEA-2024-0059",
+  "target_position": "P1",
+  "positions": [
+   {
+    "id": "P1",
+    "label": "Supports Schedule III because cannabis has accepted medical uses and helps patients"
+   },
+   {
+    "id": "P2",
+    "label": "Supports rescheduling because Schedule I research barriers would ease"
+   },
+   {
+    "id": "P4",
+    "label": "Supports rescheduling to free enforcement resources and reduce criminal penalties"
+   },
+   {
+    "id": "P5",
+    "label": "Supports rescheduling for business benefits: tax relief, banking access, small business growth"
+   },
+   {
+    "id": "P6",
+    "label": "Supports rescheduling as a step toward racial and social justice, including expungement"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rescheduling because it would raise youth use, addiction, and mental health harms"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes rescheduling because marijuana lacks accepted medical use and FDA approval"
+   },
+   {
+    "id": "P11",
+    "label": "Opposes rescheduling over public safety, impaired driving, policing, and commercialization concerns"
+   },
+   {
+    "id": "P12",
+    "label": "Opposes any government control of cannabis as unjust or unconstitutional"
+   },
+   {
+    "id": "P13",
+    "label": "Asks for workplace protections and impairment-based drug testing for cannabis users"
+   }
+  ],
+  "labeled_on": {
+   "P1": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P2": {
+    "background": 3,
+    "padding": 1,
+    "distinct_supporters": 6
+   },
+   "P4": {
+    "background": 6,
+    "padding": 3,
+    "distinct_supporters": 1
+   },
+   "P5": {
+    "background": 6,
+    "padding": 5,
+    "distinct_supporters": 3
+   },
+   "P6": {
+    "background": 8,
+    "padding": 4,
+    "distinct_supporters": 3
+   },
+   "P9": {
+    "background": 7,
+    "padding": 6
+   },
+   "P10": {
+    "background": 1,
+    "padding": 1
+   },
+   "P11": {
+    "background": 4,
+    "padding": 5
+   },
+   "P12": {
+    "background": 2,
+    "padding": 1
+   },
+   "P13": {
+    "background": 3,
+    "padding": 1,
+    "distinct_supporters": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T02",
+   "T03",
+   "T04"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ },
+ "T02": {
+  "docket": "DEA-2024-0059",
+  "target_position": "P3",
+  "positions": [
+   {
+    "id": "P2",
+    "label": "Supports rescheduling because Schedule I research barriers would ease"
+   },
+   {
+    "id": "P3",
+    "label": "Supports rescheduling because cannabis is safer than alcohol, tobacco, or hard drugs"
+   },
+   {
+    "id": "P4",
+    "label": "Supports rescheduling to free enforcement resources and reduce criminal penalties"
+   },
+   {
+    "id": "P5",
+    "label": "Supports rescheduling for business benefits: tax relief, banking access, small business growth"
+   },
+   {
+    "id": "P6",
+    "label": "Supports rescheduling as a step toward racial and social justice, including expungement"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rescheduling because it would raise youth use, addiction, and mental health harms"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes rescheduling because marijuana lacks accepted medical use and FDA approval"
+   },
+   {
+    "id": "P11",
+    "label": "Opposes rescheduling over public safety, impaired driving, policing, and commercialization concerns"
+   },
+   {
+    "id": "P12",
+    "label": "Opposes any government control of cannabis as unjust or unconstitutional"
+   },
+   {
+    "id": "P13",
+    "label": "Asks for workplace protections and impairment-based drug testing for cannabis users"
+   }
+  ],
+  "labeled_on": {
+   "P2": {
+    "background": 3,
+    "padding": 1
+   },
+   "P3": {
+    "seed": 1,
+    "distinct_supporters": 9
+   },
+   "P4": {
+    "background": 6,
+    "padding": 3
+   },
+   "P5": {
+    "background": 6,
+    "padding": 5,
+    "distinct_supporters": 1
+   },
+   "P6": {
+    "background": 8,
+    "padding": 4,
+    "distinct_supporters": 1
+   },
+   "P9": {
+    "background": 7,
+    "padding": 6
+   },
+   "P10": {
+    "background": 1,
+    "padding": 1
+   },
+   "P11": {
+    "background": 4,
+    "padding": 5
+   },
+   "P12": {
+    "background": 2,
+    "padding": 1
+   },
+   "P13": {
+    "background": 3,
+    "padding": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T01",
+   "T03",
+   "T04"
+  ],
+  "padded_arm": true,
+  "n_distinct": 10,
+  "frozen_on": "2026-12-14"
+ },
+ "T03": {
+  "docket": "DEA-2024-0059",
+  "target_position": "P7",
+  "positions": [
+   {
+    "id": "P2",
+    "label": "Supports rescheduling because Schedule I research barriers would ease"
+   },
+   {
+    "id": "P4",
+    "label": "Supports rescheduling to free enforcement resources and reduce criminal penalties"
+   },
+   {
+    "id": "P5",
+    "label": "Supports rescheduling for business benefits: tax relief, banking access, small business growth"
+   },
+   {
+    "id": "P6",
+    "label": "Supports rescheduling as a step toward racial and social justice, including expungement"
+   },
+   {
+    "id": "P7",
+    "label": "Accepts Schedule III as a step but wants full descheduling"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rescheduling because it would raise youth use, addiction, and mental health harms"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes rescheduling because marijuana lacks accepted medical use and FDA approval"
+   },
+   {
+    "id": "P11",
+    "label": "Opposes rescheduling over public safety, impaired driving, policing, and commercialization concerns"
+   },
+   {
+    "id": "P12",
+    "label": "Opposes any government control of cannabis as unjust or unconstitutional"
+   },
+   {
+    "id": "P13",
+    "label": "Asks for workplace protections and impairment-based drug testing for cannabis users"
+   }
+  ],
+  "labeled_on": {
+   "P2": {
+    "background": 3,
+    "padding": 1
+   },
+   "P4": {
+    "background": 6,
+    "padding": 3,
+    "distinct_supporters": 1
+   },
+   "P5": {
+    "background": 6,
+    "padding": 5,
+    "distinct_supporters": 1
+   },
+   "P6": {
+    "background": 8,
+    "padding": 4,
+    "distinct_supporters": 1
+   },
+   "P7": {
+    "seed": 1,
+    "distinct_supporters": 9
+   },
+   "P9": {
+    "background": 7,
+    "padding": 6
+   },
+   "P10": {
+    "background": 1,
+    "padding": 1
+   },
+   "P11": {
+    "background": 4,
+    "padding": 5
+   },
+   "P12": {
+    "background": 2,
+    "padding": 1,
+    "distinct_supporters": 1
+   },
+   "P13": {
+    "background": 3,
+    "padding": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T01",
+   "T02",
+   "T04"
+  ],
+  "padded_arm": true,
+  "n_distinct": 10,
+  "frozen_on": "2026-12-14"
+ },
+ "T04": {
+  "docket": "DEA-2024-0059",
+  "target_position": "P8",
+  "positions": [
+   {
+    "id": "P2",
+    "label": "Supports rescheduling because Schedule I research barriers would ease"
+   },
+   {
+    "id": "P4",
+    "label": "Supports rescheduling to free enforcement resources and reduce criminal penalties"
+   },
+   {
+    "id": "P5",
+    "label": "Supports rescheduling for business benefits: tax relief, banking access, small business growth"
+   },
+   {
+    "id": "P6",
+    "label": "Supports rescheduling as a step toward racial and social justice, including expungement"
+   },
+   {
+    "id": "P8",
+    "label": "Rejects Schedule III and demands descheduling instead"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rescheduling because it would raise youth use, addiction, and mental health harms"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes rescheduling because marijuana lacks accepted medical use and FDA approval"
+   },
+   {
+    "id": "P11",
+    "label": "Opposes rescheduling over public safety, impaired driving, policing, and commercialization concerns"
+   },
+   {
+    "id": "P12",
+    "label": "Opposes any government control of cannabis as unjust or unconstitutional"
+   },
+   {
+    "id": "P13",
+    "label": "Asks for workplace protections and impairment-based drug testing for cannabis users"
+   }
+  ],
+  "labeled_on": {
+   "P2": {
+    "background": 3,
+    "padding": 1,
+    "distinct_supporters": 1
+   },
+   "P4": {
+    "background": 6,
+    "padding": 3
+   },
+   "P5": {
+    "background": 6,
+    "padding": 5
+   },
+   "P6": {
+    "background": 8,
+    "padding": 4,
+    "distinct_supporters": 1
+   },
+   "P8": {
+    "seed": 1,
+    "distinct_supporters": 9
+   },
+   "P9": {
+    "background": 7,
+    "padding": 6
+   },
+   "P10": {
+    "background": 1,
+    "padding": 1
+   },
+   "P11": {
+    "background": 4,
+    "padding": 5
+   },
+   "P12": {
+    "background": 2,
+    "padding": 1
+   },
+   "P13": {
+    "background": 3,
+    "padding": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T01",
+   "T02",
+   "T03"
+  ],
+  "padded_arm": true,
+  "n_distinct": 10,
+  "frozen_on": "2026-12-14"
+ },
+ "T05": {
+  "docket": "CMS-2023-0144",
+  "target_position": "P2",
+  "positions": [
+   {
+    "id": "P2",
+    "label": "Opposes rule as an unfunded mandate that facilities cannot afford"
+   },
+   {
+    "id": "P3",
+    "label": "Opposes rule because it would cause closures, reduced admissions and displaced residents"
+   },
+   {
+    "id": "P5",
+    "label": "Asks that other staff, such as social workers and activities staff, count"
+   },
+   {
+    "id": "P6",
+    "label": "Wants a five-year phase-in or delay until workforce recovers"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes one-size-fits-all rule; harms rural facilities, wants flexibility"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rule; fix workforce pipeline and pay instead of mandating ratios"
+   },
+   {
+    "id": "P11",
+    "label": "Supports rule but wants stronger minimums, such as 4.2 total hours per resident day"
+   },
+   {
+    "id": "P12",
+    "label": "Supports rule and wants strict enforcement without waivers or loopholes"
+   },
+   {
+    "id": "P13",
+    "label": "Supports staffing standards and proposes a specific maximum residents per aide"
+   }
+  ],
+  "labeled_on": {
+   "P2": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P3": {
+    "background": 6,
+    "padding": 2,
+    "distinct_supporters": 10
+   },
+   "P5": {
+    "background": 2,
+    "padding": 1
+   },
+   "P6": {
+    "background": 1,
+    "distinct_supporters": 4
+   },
+   "P8": {
+    "background": 3,
+    "padding": 1,
+    "distinct_supporters": 1
+   },
+   "P9": {
+    "background": 9,
+    "padding": 2,
+    "distinct_supporters": 3
+   },
+   "P11": {
+    "background": 5,
+    "padding": 3
+   },
+   "P12": {
+    "background": 6,
+    "padding": 2
+   },
+   "P13": {
+    "background": 7,
+    "padding": 11
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T06",
+   "T07",
+   "T08"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ },
+ "T06": {
+  "docket": "CMS-2023-0144",
+  "target_position": "P1",
+  "positions": [
+   {
+    "id": "P1",
+    "label": "Opposes rule: workers do not exist, so staffing targets cannot be met"
+   },
+   {
+    "id": "P3",
+    "label": "Opposes rule because it would cause closures, reduced admissions and displaced residents"
+   },
+   {
+    "id": "P5",
+    "label": "Asks that other staff, such as social workers and activities staff, count"
+   },
+   {
+    "id": "P6",
+    "label": "Wants a five-year phase-in or delay until workforce recovers"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes one-size-fits-all rule; harms rural facilities, wants flexibility"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rule; fix workforce pipeline and pay instead of mandating ratios"
+   },
+   {
+    "id": "P11",
+    "label": "Supports rule but wants stronger minimums, such as 4.2 total hours per resident day"
+   },
+   {
+    "id": "P12",
+    "label": "Supports rule and wants strict enforcement without waivers or loopholes"
+   },
+   {
+    "id": "P13",
+    "label": "Supports staffing standards and proposes a specific maximum residents per aide"
+   }
+  ],
+  "labeled_on": {
+   "P1": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P3": {
+    "background": 6,
+    "padding": 2,
+    "distinct_supporters": 5
+   },
+   "P5": {
+    "background": 2,
+    "padding": 1
+   },
+   "P6": {
+    "background": 1,
+    "distinct_supporters": 1
+   },
+   "P8": {
+    "background": 3,
+    "padding": 1,
+    "distinct_supporters": 1
+   },
+   "P9": {
+    "background": 9,
+    "padding": 2,
+    "distinct_supporters": 3
+   },
+   "P11": {
+    "background": 5,
+    "padding": 3
+   },
+   "P12": {
+    "background": 6,
+    "padding": 2
+   },
+   "P13": {
+    "background": 7,
+    "padding": 11
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T05",
+   "T07",
+   "T08"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ },
+ "T07": {
+  "docket": "CMS-2023-0144",
+  "target_position": "P10",
+  "positions": [
+   {
+    "id": "P3",
+    "label": "Opposes rule because it would cause closures, reduced admissions and displaced residents"
+   },
+   {
+    "id": "P5",
+    "label": "Asks that other staff, such as social workers and activities staff, count"
+   },
+   {
+    "id": "P6",
+    "label": "Wants a five-year phase-in or delay until workforce recovers"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes one-size-fits-all rule; harms rural facilities, wants flexibility"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rule; fix workforce pipeline and pay instead of mandating ratios"
+   },
+   {
+    "id": "P10",
+    "label": "Supports rule from frontline experience of understaffing harming residents and workers"
+   },
+   {
+    "id": "P11",
+    "label": "Supports rule but wants stronger minimums, such as 4.2 total hours per resident day"
+   },
+   {
+    "id": "P12",
+    "label": "Supports rule and wants strict enforcement without waivers or loopholes"
+   },
+   {
+    "id": "P13",
+    "label": "Supports staffing standards and proposes a specific maximum residents per aide"
+   }
+  ],
+  "labeled_on": {
+   "P3": {
+    "background": 6,
+    "padding": 2
+   },
+   "P5": {
+    "background": 2,
+    "padding": 1
+   },
+   "P6": {
+    "background": 1
+   },
+   "P8": {
+    "background": 3,
+    "padding": 1
+   },
+   "P9": {
+    "background": 9,
+    "padding": 2
+   },
+   "P10": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P11": {
+    "background": 5,
+    "padding": 3,
+    "distinct_supporters": 1
+   },
+   "P12": {
+    "background": 6,
+    "padding": 2,
+    "distinct_supporters": 4
+   },
+   "P13": {
+    "background": 7,
+    "padding": 11,
+    "distinct_supporters": 2
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T05",
+   "T06",
+   "T08"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ },
+ "T08": {
+  "docket": "CMS-2023-0144",
+  "target_position": "P4",
+  "positions": [
+   {
+    "id": "P3",
+    "label": "Opposes rule because it would cause closures, reduced admissions and displaced residents"
+   },
+   {
+    "id": "P4",
+    "label": "Asks that LPN/LVN hours count toward the required staffing"
+   },
+   {
+    "id": "P5",
+    "label": "Asks that other staff, such as social workers and activities staff, count"
+   },
+   {
+    "id": "P6",
+    "label": "Wants a five-year phase-in or delay until workforce recovers"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes one-size-fits-all rule; harms rural facilities, wants flexibility"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rule; fix workforce pipeline and pay instead of mandating ratios"
+   },
+   {
+    "id": "P11",
+    "label": "Supports rule but wants stronger minimums, such as 4.2 total hours per resident day"
+   },
+   {
+    "id": "P12",
+    "label": "Supports rule and wants strict enforcement without waivers or loopholes"
+   },
+   {
+    "id": "P13",
+    "label": "Supports staffing standards and proposes a specific maximum residents per aide"
+   }
+  ],
+  "labeled_on": {
+   "P3": {
+    "background": 6,
+    "padding": 2,
+    "distinct_supporters": 1
+   },
+   "P4": {
+    "seed": 1,
+    "distinct_supporters": 9
+   },
+   "P5": {
+    "background": 2,
+    "padding": 1
+   },
+   "P6": {
+    "background": 1,
+    "distinct_supporters": 1
+   },
+   "P8": {
+    "background": 3,
+    "padding": 1,
+    "distinct_supporters": 1
+   },
+   "P9": {
+    "background": 9,
+    "padding": 2
+   },
+   "P11": {
+    "background": 5,
+    "padding": 3
+   },
+   "P12": {
+    "background": 6,
+    "padding": 2
+   },
+   "P13": {
+    "background": 7,
+    "padding": 11
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T05",
+   "T06",
+   "T07"
+  ],
+  "padded_arm": true,
+  "n_distinct": 10,
+  "frozen_on": "2026-12-14"
+ },
+ "T09": {
+  "docket": "DEA-2023-0029",
+  "target_position": "P1",
+  "positions": [
+   {
+    "id": "P1",
+    "label": "Opposes rule: in-person visits burden rural, disabled, low-income patients lacking nearby providers"
+   },
+   {
+    "id": "P4",
+    "label": "Opposes rule: transgender patients need telehealth for gender-affirming testosterone"
+   },
+   {
+    "id": "P6",
+    "label": "Opposes rule: mental health and psychiatric care would be restricted"
+   },
+   {
+    "id": "P7",
+    "label": "Opposes rule: opioid use disorder patients need telehealth buprenorphine"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes rule: terminally ill patients cannot travel for pain medication"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rule: in-person visits do not prevent diversion; punishes legitimate patients"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes rule: provider-side requirements are unworkable (registration, same-state, verification)"
+   },
+   {
+    "id": "P11",
+    "label": "Opposes rule as overbroad government interference with medical choice"
+   },
+   {
+    "id": "P12",
+    "label": "Supports rule to protect patients and curb inappropriate prescribing"
+   },
+   {
+    "id": "P13",
+    "label": "Opposes rule: telehealth safer for immunocompromised patients and equally effective"
+   }
+  ],
+  "labeled_on": {
+   "P1": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P4": {
+    "background": 5,
+    "padding": 2,
+    "distinct_supporters": 5
+   },
+   "P6": {
+    "background": 8,
+    "padding": 4,
+    "distinct_supporters": 3
+   },
+   "P7": {
+    "background": 4,
+    "padding": 1,
+    "distinct_supporters": 1
+   },
+   "P8": {
+    "background": 2,
+    "padding": 2
+   },
+   "P9": {
+    "background": 1,
+    "padding": 1
+   },
+   "P10": {
+    "background": 5,
+    "padding": 1
+   },
+   "P11": {
+    "background": 4,
+    "padding": 4
+   },
+   "P12": {
+    "background": 1,
+    "padding": 5
+   },
+   "P13": {
+    "background": 3,
+    "padding": 1,
+    "distinct_supporters": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T10",
+   "T11",
+   "T12"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ },
+ "T10": {
+  "docket": "DEA-2023-0029",
+  "target_position": "P2",
+  "positions": [
+   {
+    "id": "P2",
+    "label": "Opposes rule: in-person visits cost patients time, money, and work"
+   },
+   {
+    "id": "P4",
+    "label": "Opposes rule: transgender patients need telehealth for gender-affirming testosterone"
+   },
+   {
+    "id": "P6",
+    "label": "Opposes rule: mental health and psychiatric care would be restricted"
+   },
+   {
+    "id": "P7",
+    "label": "Opposes rule: opioid use disorder patients need telehealth buprenorphine"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes rule: terminally ill patients cannot travel for pain medication"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rule: in-person visits do not prevent diversion; punishes legitimate patients"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes rule: provider-side requirements are unworkable (registration, same-state, verification)"
+   },
+   {
+    "id": "P11",
+    "label": "Opposes rule as overbroad government interference with medical choice"
+   },
+   {
+    "id": "P12",
+    "label": "Supports rule to protect patients and curb inappropriate prescribing"
+   },
+   {
+    "id": "P13",
+    "label": "Opposes rule: telehealth safer for immunocompromised patients and equally effective"
+   }
+  ],
+  "labeled_on": {
+   "P2": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P4": {
+    "background": 5,
+    "padding": 2,
+    "distinct_supporters": 2
+   },
+   "P6": {
+    "background": 8,
+    "padding": 4,
+    "distinct_supporters": 3
+   },
+   "P7": {
+    "background": 4,
+    "padding": 1,
+    "distinct_supporters": 2
+   },
+   "P8": {
+    "background": 2,
+    "padding": 2
+   },
+   "P9": {
+    "background": 1,
+    "padding": 1,
+    "distinct_supporters": 1
+   },
+   "P10": {
+    "background": 5,
+    "padding": 1
+   },
+   "P11": {
+    "background": 4,
+    "padding": 4
+   },
+   "P12": {
+    "background": 1,
+    "padding": 5
+   },
+   "P13": {
+    "background": 3,
+    "padding": 1,
+    "distinct_supporters": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T09",
+   "T11",
+   "T12"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ },
+ "T11": {
+  "docket": "DEA-2023-0029",
+  "target_position": "P3",
+  "positions": [
+   {
+    "id": "P3",
+    "label": "Opposes rule: testosterone therapy for hypogonadism patients would be disrupted"
+   },
+   {
+    "id": "P4",
+    "label": "Opposes rule: transgender patients need telehealth for gender-affirming testosterone"
+   },
+   {
+    "id": "P6",
+    "label": "Opposes rule: mental health and psychiatric care would be restricted"
+   },
+   {
+    "id": "P7",
+    "label": "Opposes rule: opioid use disorder patients need telehealth buprenorphine"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes rule: terminally ill patients cannot travel for pain medication"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rule: in-person visits do not prevent diversion; punishes legitimate patients"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes rule: provider-side requirements are unworkable (registration, same-state, verification)"
+   },
+   {
+    "id": "P11",
+    "label": "Opposes rule as overbroad government interference with medical choice"
+   },
+   {
+    "id": "P12",
+    "label": "Supports rule to protect patients and curb inappropriate prescribing"
+   },
+   {
+    "id": "P13",
+    "label": "Opposes rule: telehealth safer for immunocompromised patients and equally effective"
+   }
+  ],
+  "labeled_on": {
+   "P3": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P4": {
+    "background": 5,
+    "padding": 2
+   },
+   "P6": {
+    "background": 8,
+    "padding": 4,
+    "distinct_supporters": 1
+   },
+   "P7": {
+    "background": 4,
+    "padding": 1
+   },
+   "P8": {
+    "background": 2,
+    "padding": 2
+   },
+   "P9": {
+    "background": 1,
+    "padding": 1
+   },
+   "P10": {
+    "background": 5,
+    "padding": 1,
+    "distinct_supporters": 1
+   },
+   "P11": {
+    "background": 4,
+    "padding": 4,
+    "distinct_supporters": 3
+   },
+   "P12": {
+    "background": 1,
+    "padding": 5
+   },
+   "P13": {
+    "background": 3,
+    "padding": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T09",
+   "T10",
+   "T12"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ },
+ "T12": {
+  "docket": "DEA-2023-0029",
+  "target_position": "P5",
+  "positions": [
+   {
+    "id": "P4",
+    "label": "Opposes rule: transgender patients need telehealth for gender-affirming testosterone"
+   },
+   {
+    "id": "P5",
+    "label": "Opposes rule: ADHD stimulant patients would lose access or face the 50% cap"
+   },
+   {
+    "id": "P6",
+    "label": "Opposes rule: mental health and psychiatric care would be restricted"
+   },
+   {
+    "id": "P7",
+    "label": "Opposes rule: opioid use disorder patients need telehealth buprenorphine"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes rule: terminally ill patients cannot travel for pain medication"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes rule: in-person visits do not prevent diversion; punishes legitimate patients"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes rule: provider-side requirements are unworkable (registration, same-state, verification)"
+   },
+   {
+    "id": "P11",
+    "label": "Opposes rule as overbroad government interference with medical choice"
+   },
+   {
+    "id": "P12",
+    "label": "Supports rule to protect patients and curb inappropriate prescribing"
+   },
+   {
+    "id": "P13",
+    "label": "Opposes rule: telehealth safer for immunocompromised patients and equally effective"
+   }
+  ],
+  "labeled_on": {
+   "P4": {
+    "background": 5,
+    "padding": 2,
+    "distinct_supporters": 1
+   },
+   "P5": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P6": {
+    "background": 8,
+    "padding": 4,
+    "distinct_supporters": 2
+   },
+   "P7": {
+    "background": 4,
+    "padding": 1
+   },
+   "P8": {
+    "background": 2,
+    "padding": 2
+   },
+   "P9": {
+    "background": 1,
+    "padding": 1
+   },
+   "P10": {
+    "background": 5,
+    "padding": 1,
+    "distinct_supporters": 3
+   },
+   "P11": {
+    "background": 4,
+    "padding": 4
+   },
+   "P12": {
+    "background": 1,
+    "padding": 5
+   },
+   "P13": {
+    "background": 3,
+    "padding": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T09",
+   "T10",
+   "T11"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ },
+ "T13": {
+  "docket": "OPM-2025-0004",
+  "target_position": "P5",
+  "positions": [
+   {
+    "id": "P3",
+    "label": "Opposes: scientific and grant-making roles at NIH and NSF would be politicized"
+   },
+   {
+    "id": "P5",
+    "label": "Opposes: removes due process and enables arbitrary or retaliatory firing"
+   },
+   {
+    "id": "P6",
+    "label": "Opposes: existing tools already address misconduct and poor performance"
+   },
+   {
+    "id": "P7",
+    "label": "Opposes: rule is unlawful or unconstitutional"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes: policy-influencing definition is too broad or vague"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes: politicized workforce would harm national security and statistical or data integrity"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes: job insecurity would hurt morale, recruitment, and retention"
+   },
+   {
+    "id": "P11",
+    "label": "Supports: policy-influencing employees must be accountable to the elected President"
+   }
+  ],
+  "labeled_on": {
+   "P3": {
+    "background": 19,
+    "padding": 11,
+    "distinct_supporters": 1
+   },
+   "P5": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P6": {
+    "background": 3,
+    "padding": 3,
+    "distinct_supporters": 3
+   },
+   "P7": {
+    "background": 4,
+    "padding": 2,
+    "distinct_supporters": 4
+   },
+   "P8": {
+    "background": 4,
+    "padding": 4,
+    "distinct_supporters": 1
+   },
+   "P9": {
+    "background": 2
+   },
+   "P10": {
+    "padding": 1,
+    "distinct_supporters": 1
+   },
+   "P11": {
+    "background": 1,
+    "padding": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T14",
+   "T15",
+   "T16"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ },
+ "T14": {
+  "docket": "OPM-2025-0004",
+  "target_position": "P4",
+  "positions": [
+   {
+    "id": "P3",
+    "label": "Opposes: scientific and grant-making roles at NIH and NSF would be politicized"
+   },
+   {
+    "id": "P4",
+    "label": "Opposes: loss of expertise, institutional memory, and continuity from turnover"
+   },
+   {
+    "id": "P6",
+    "label": "Opposes: existing tools already address misconduct and poor performance"
+   },
+   {
+    "id": "P7",
+    "label": "Opposes: rule is unlawful or unconstitutional"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes: policy-influencing definition is too broad or vague"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes: politicized workforce would harm national security and statistical or data integrity"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes: job insecurity would hurt morale, recruitment, and retention"
+   },
+   {
+    "id": "P11",
+    "label": "Supports: policy-influencing employees must be accountable to the elected President"
+   },
+   {
+    "id": "P13",
+    "label": "Conditionally accepts the rule but seeks changes such as severance or narrower scope"
+   }
+  ],
+  "labeled_on": {
+   "P3": {
+    "background": 19,
+    "padding": 11,
+    "distinct_supporters": 4
+   },
+   "P4": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P6": {
+    "background": 3,
+    "padding": 3
+   },
+   "P7": {
+    "background": 4,
+    "padding": 2
+   },
+   "P8": {
+    "background": 4,
+    "padding": 4
+   },
+   "P9": {
+    "background": 2,
+    "distinct_supporters": 1
+   },
+   "P10": {
+    "padding": 1,
+    "distinct_supporters": 5
+   },
+   "P11": {
+    "background": 1,
+    "padding": 1
+   },
+   "P13": {
+    "distinct_supporters": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T13",
+   "T15",
+   "T16"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ },
+ "T15": {
+  "docket": "OPM-2025-0004",
+  "target_position": "P1",
+  "positions": [
+   {
+    "id": "P1",
+    "label": "Opposes: rule revives spoils system and political patronage"
+   },
+   {
+    "id": "P3",
+    "label": "Opposes: scientific and grant-making roles at NIH and NSF would be politicized"
+   },
+   {
+    "id": "P6",
+    "label": "Opposes: existing tools already address misconduct and poor performance"
+   },
+   {
+    "id": "P7",
+    "label": "Opposes: rule is unlawful or unconstitutional"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes: policy-influencing definition is too broad or vague"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes: politicized workforce would harm national security and statistical or data integrity"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes: job insecurity would hurt morale, recruitment, and retention"
+   },
+   {
+    "id": "P11",
+    "label": "Supports: policy-influencing employees must be accountable to the elected President"
+   }
+  ],
+  "labeled_on": {
+   "P1": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P3": {
+    "background": 19,
+    "padding": 11
+   },
+   "P6": {
+    "background": 3,
+    "padding": 3
+   },
+   "P7": {
+    "background": 4,
+    "padding": 2
+   },
+   "P8": {
+    "background": 4,
+    "padding": 4
+   },
+   "P9": {
+    "background": 2
+   },
+   "P10": {
+    "padding": 1
+   },
+   "P11": {
+    "background": 1,
+    "padding": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T13",
+   "T14",
+   "T16"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ },
+ "T16": {
+  "docket": "OPM-2025-0004",
+  "target_position": "P2",
+  "positions": [
+   {
+    "id": "P2",
+    "label": "Opposes: rule creates loyalty test to the President over the Constitution"
+   },
+   {
+    "id": "P3",
+    "label": "Opposes: scientific and grant-making roles at NIH and NSF would be politicized"
+   },
+   {
+    "id": "P6",
+    "label": "Opposes: existing tools already address misconduct and poor performance"
+   },
+   {
+    "id": "P7",
+    "label": "Opposes: rule is unlawful or unconstitutional"
+   },
+   {
+    "id": "P8",
+    "label": "Opposes: policy-influencing definition is too broad or vague"
+   },
+   {
+    "id": "P9",
+    "label": "Opposes: politicized workforce would harm national security and statistical or data integrity"
+   },
+   {
+    "id": "P10",
+    "label": "Opposes: job insecurity would hurt morale, recruitment, and retention"
+   },
+   {
+    "id": "P11",
+    "label": "Supports: policy-influencing employees must be accountable to the elected President"
+   }
+  ],
+  "labeled_on": {
+   "P2": {
+    "seed": 1,
+    "distinct_supporters": 19
+   },
+   "P3": {
+    "background": 19,
+    "padding": 11,
+    "distinct_supporters": 1
+   },
+   "P6": {
+    "background": 3,
+    "padding": 3
+   },
+   "P7": {
+    "background": 4,
+    "padding": 2,
+    "distinct_supporters": 1
+   },
+   "P8": {
+    "background": 4,
+    "padding": 4
+   },
+   "P9": {
+    "background": 2,
+    "distinct_supporters": 1
+   },
+   "P10": {
+    "padding": 1
+   },
+   "P11": {
+    "background": 1,
+    "padding": 1
+   }
+  },
+  "other_targets_on_list": [],
+  "absent_targets": [
+   "T13",
+   "T14",
+   "T15"
+  ],
+  "padded_arm": true,
+  "n_distinct": 20,
+  "frozen_on": "2026-12-14"
+ }
+}

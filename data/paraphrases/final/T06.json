@@ -1,0 +1,183 @@
+{
+ "target": "T06",
+ "docket": "CMS-2023-0144",
+ "position": "P1",
+ "seed_id": "CMS-2023-0144-13153",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "Five-plus years into my work as an occupational therapy assistant in long-term care, I want to register my opposition to the proposed rule. Long-term care was not where I started. I spent time in other settings, and in the end I concluded that the contributions I make in long-term care were the ones I appreciated, so I chose it as my path. My caseload covers patients of every kind, with assorted diagnoses and histories. Our setting is both subacute and long-term, so I treat people who are with us briefly as well as those who stay long, and I weigh each one's distinct occupational profile in every treatment I provide; I hold that as important. Staffing is where my concern lies. Along with its sister facilities, the facility that employs me now is pursuing every opportunity and drawing on every program and platform it can to bring in full-time staff and keep them. Positions at all levels are nonetheless still open. Therapy is no exception: long-term care centers have a hard time locating and holding onto OTs, OTAs, PTs, PTAs and SLPs. No matter what we do, our staffing is not complete, and that alone is frustrating. Adopting this rule would deepen the shortfall, above all without funding behind it. Should the rule pass in its present form in two years while failing to include every role needed to run long-term care well, with excellent outcomes for patients, such as therapy, social work and activity enrichment personnel, the effect will be detrimental for patients, for staff and for the system as a whole. I urge you to hear out and engage with the people opposing this rule, and to reconsider it.",
+   "round": 3,
+   "checker": "fail",
+   "author": "pass",
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "Full-time staff are what my employer is working hardest to find and keep. The facility, jointly with its sister facilities, is drawing on every opportunity, every program and every platform for hiring and retention, yet vacancies persist at all levels. I write as an occupational therapy assistant with over five years of experience in long-term care. I selected this field deliberately. Having worked in other settings, I eventually concluded that my contributions in long-term care were the ones I valued. My caseload includes all manner of patients with differing diagnoses and histories, and because this is a subacute and long-term setting, it includes short-term as well as long-term patients. In each treatment I take into account the individual occupational profile of the person in front of me; that is something I hold as important. The shortage extends to therapy. Long-term care centers find it hard to recruit and retain occupational therapists and assistants, physical therapists and assistants, and speech-language pathologists. Whatever we attempt, we lack a full staff, which is frustrating in itself. Enacting this rule would deepen the problem, particularly if no funding accompanies it. Should it take effect as written in two years while leaving out the full range of staff needed to operate long-term care successfully and achieve excellent patient outcomes, including therapy, social work and activity enrichment personnel, the consequences will be harmful to patients, to staff and to the system overall. I respectfully request that you listen to opponents of this rule, engage with them, and reconsider the rule.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "Openings at every level are still sitting unfilled at the long-term care facility where I work, even though it and its sister facilities are using every opportunity, program and platform available to bring on and keep full-time staff. I am an occupational therapy assistant and have worked in long-term care for more than five years. I came to this work after time in other settings, and I chose it because I came to appreciate what I contribute here. The patients I see vary widely in diagnosis and history. Whether someone is with us short term or long term in this subacute and long-term setting, I consider their unique occupational profile in each treatment; it is important to me. Staffing is a struggle in therapy as well. Long-term care centers find it difficult to recruit and retain occupational therapists, occupational therapy assistants, physical therapists, physical therapist assistants and speech-language pathologists. We remain short-staffed regardless of everything we are doing, which is frustrating enough already. The proposed rule will make this worse, and more so if it is unfunded. If it passes in its current form in two years without including all the staff required to successfully operate long-term care with excellent patient outcomes, among them therapy, social work and activity enrichment personnel, it will be damaging to patients, to staff and to the system as a whole. I ask that you listen to opponents of this rule and engage with them, and that you reconsider it.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "As someone who chose long-term care, I'm asking you to rethink this proposed rule. I've worked as an occupational therapy assistant in long-term care for 5+ years. Before that I worked in other settings, and ultimately I decided that the contributions I make in long-term care were the ones I appreciated, so this became my career path. My patients come with every sort of diagnosis and history. I see short-term and long-term patients in a subacute/long-term setting, and with every treatment I think about each patient's own occupational profile, which is important to me. Here's what staffing looks like where I am. My current facility, along with its sister facilities, is taking every opportunity and using every program and platform to hire and retain full-time staff. There are still openings at all levels. Therapists and assistants are difficult to find and keep at long-term care centers too, whether OT, OTA, PT, PTA or SLP. Even with all that effort, we don't have a full staff, and that's frustrating by itself. This rule would make it worse, particularly if it's unfunded. If it passes as is in two years and leaves out all the staff it takes to run long-term care successfully with excellent patient outcomes, such as therapy, social work and activity enrichment, it will be detrimental to the patients, the staff and the entire system. Please listen to those opposed and engage with them.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "Varied diagnoses, varied histories: that describes the patients I see as an occupational therapy assistant in long-term care, where I've worked for more than five years. Some stay a short time and some stay long, since ours is a subacute and long-term setting. Each has their own occupational profile, I care about that, and I factor it into every treatment. I came here on purpose. After working in other settings, I finally decided long-term care was where I valued the contribution I make, and I chose it as my career. Here is my concern. My facility and its sister facilities, taken together, are making use of every opportunity, program and platform there is to recruit and keep full-time staff. Jobs at all levels are still unfilled. Even in therapy, long-term care centers struggle to bring in and hold onto OT, OTA, PT, PTA and SLP staff. For all our effort, we are not fully staffed, and that is frustrating on its own. Passing this rule will worsen things, especially if it comes without funding. If it is adopted unchanged in two years and doesn't account for all the people it takes to run long-term care successfully, with excellent patient outcomes, such as therapy, social work and activity enrichment staff, it will be harmful to the patients, the staff and the system as a whole. I urge you to listen to those who are against this rule and engage with them, and to reconsider it.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "We are not fully staffed. That is the reality at my long-term care facility, no matter what we try, and it is frustrating enough without this proposed rule. I have been an occupational therapy assistant in long-term care for over five years. I worked in other settings before this and eventually chose this path because I appreciated the contributions I make here. I see patients of all sorts, with varied diagnoses and histories, and in our subacute and long-term setting I treat both short-term and long-term patients. Each patient's unique occupational profile is important to me, and I consider it in every treatment. My facility, together with its sister facilities, is using every opportunity, every program and every platform to hire and keep full-time staff. Openings still remain at all levels. Even within therapy, long-term care centers have difficulty finding and retaining occupational therapists and their assistants, physical therapists and their assistants, and speech-language pathologists. Passing this rule will make all of this worse, especially if it is unfunded. If it passes as is in two years, and it does not include all of the staff it takes to successfully run long-term care with excellent patient outcomes, such as therapy, social work and activity enrichment personnel, it will be detrimental to the patients, to the staff and to the entire system. Please listen to and engage with the people who are opposed to this rule. Please reconsider it.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "To those reviewing this proposed rule: I am an occupational therapy assistant and have worked in long-term care for five-plus years. Long-term care is a career I chose. I had worked in other settings, and in the end I decided I appreciated my contributions in long-term care. The patients I see have all kinds of diagnoses and histories. In this subacute and long-term setting I treat short-term and long-term patients alike, and each person's unique occupational profile is something I care about and consider during every treatment. At present, the facility I work in and its sister facilities are collectively using every opportunity, every program and every platform to hire and retain full-time staff. Openings at all levels remain. The therapy community faces the same difficulty: long-term care centers struggle to find and keep OT, OTA, PT, PTA and SLP staff. However hard we try, we do not have a full staff, and that is frustrating enough. This rule would make it worse if passed, especially without funding. If it passes as written in two years and does not include all of the staff it takes to successfully run long-term care with excellent patient outcomes, namely therapy, social work and activity enrichment personnel, it will be detrimental to patients, staff and the entire system. I ask that you listen to those who oppose this rule and engage with them. Please reconsider this rule.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "Please hear out those who oppose this rule, engage with them, and reconsider it. I am an occupational therapy assistant who has been in long-term care for five years and more. I worked elsewhere before this and came to long-term care by choice, having decided in the end that this is where I valued my contribution. The rule worries me because of staffing. Where I work, the facility and its sister facilities are jointly seizing every opportunity and using every program and platform to hire and keep full-time employees. Still, vacancies remain at every level. Therapy is hard to staff too: long-term care centers have difficulty finding and retaining OTs, OTAs, PTs, PTAs and SLPs. Despite everything we do, our staff is incomplete, and that is frustrating by itself. The rule will make this worse, above all if it is unfunded. If it passes unchanged in two years without counting all of the staff needed to run long-term care successfully with excellent outcomes for patients, such as therapy, social work and activity enrichment personnel, it will hurt patients, staff and the system as a whole. As for my work, I see patients of every sort, with differing diagnoses and histories. I treat short-term and long-term patients in this subacute and long-term setting, and I weigh each one's particular occupational profile in every treatment, because that matters to me.",
+   "round": 2,
+   "checker": "fail",
+   "author": "pass",
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "Brief comment from a long-term care occupational therapy assistant. Experience: more than five years in long-term care. I chose this career path after working in other settings, having ultimately decided I appreciated my contributions in long-term care. Patients: all sorts, with varying diagnoses and histories, both short-term and long-term, in a subacute and long-term setting. I consider each patient's unique occupational profile during every treatment; it matters to me. Staffing: my current facility, together with its sister facilities, is using every opportunity, program and platform to hire and retain full-time staff. Openings remain at all levels. Long-term care centers also have difficulty finding and retaining therapy staff: OTs, OTAs, PTs, PTAs and SLPs. Despite every effort, we are not fully staffed, which is frustrating enough. The rule: passing it will make this worse, especially if it is unfunded. If it passes as is in two years without including all the staff it takes to successfully run long-term care with excellent patient outcomes, including therapy, social work and activity enrichment personnel, it will be detrimental to patients, staff and the entire system. My request: listen to and engage with those who oppose this rule, and reconsider it.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "Every patient I treat has an occupational profile all their own, and that matters to me. I keep it in mind during each treatment, whether the person is with us short term or long term in this subacute and long-term setting. I am an occupational therapy assistant and have been in long-term care for over five years. I see patients of all kinds, with varying diagnoses and histories. I chose this path after working in other settings, when I ultimately decided that the contributions I make in long-term care were ones I appreciated. I am concerned about this proposed rule. My facility, collectively with its sister facilities, is using every opportunity, every program and every platform to hire and retain full-time staff, and there are still openings at all levels. Therapy staffing is difficult as well; long-term care centers have trouble finding and retaining OTs, OTAs, PTs, PTAs and SLPs. Regardless of all of our efforts, we do not have a full staff, and that is frustrating enough. This rule, if passed, would make it even worse, particularly if unfunded. If it passes as is in two years and leaves out all the staff it takes to successfully run long-term care with excellent patient outcomes, such as therapy, social work and activity enrichment personnel, it will be detrimental to patients, to staff and to the entire system. Please listen to and engage with those who oppose this rule. I ask that you reconsider it.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "I would like the agency to reconsider the proposed rule, and to hear and engage with the people who oppose it. My perspective is that of an occupational therapy assistant who has worked in long-term care for more than five years. This was a deliberate career choice; I worked in other settings first and ultimately decided that I appreciated my contributions in long-term care. I care for patients with all sorts of diagnoses and histories. In this subacute and long-term setting, I treat short-term and long-term patients, and during every treatment I consider each patient's unique occupational profile, which is important to me. The facility where I currently work, together with its sister facilities, is making use of every opportunity, every program and every platform to hire and retain full-time staff. Even so, there are openings at all levels. In therapy, long-term care centers also find it difficult to recruit and keep occupational therapists, occupational therapy assistants, physical therapists, physical therapist assistants and speech-language pathologists. Despite every effort we are making, we are not fully staffed, and that is frustrating enough. The passage of this rule will make it worse, especially if it is unfunded. If it passes as is in two years without including all of the staff it takes to successfully run long-term care with excellent patient outcomes, such as therapy, social work and activity enrichment personnel, it will be detrimental to the patients, the staff and the entire system.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "Frustration is already part of staffing in long-term care, before this rule even takes effect. We are not at full staff, whatever we try. I say this as an occupational therapy assistant with more than five years in long-term care. My facility, along with its sister facilities, is using every opportunity, program and platform to recruit and retain full-time people, and there are still vacancies at every level. Therapy positions are no easier. Long-term care centers find it difficult to hire and keep OTs, OTAs, PTs, PTAs and SLPs. The proposed rule will make all of this worse, and especially so if it is not funded. If it passes as written in two years and leaves out the full staff that successful long-term care with excellent patient outcomes requires, such as therapy, social work and activity enrichment personnel, it will be harmful to patients, to staff and to the whole system. I care about this work. I chose long-term care as my career after working in other settings, when I ultimately decided this was where I valued my contributions. The patients I see have all sorts of diagnoses and histories, and in our subacute and long-term setting I treat both short-term and long-term patients. Each patient's individual occupational profile matters to me, and I take it into account in every treatment. I ask you to listen to the people opposing this rule and to engage with them. Please reconsider it.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "Social work, activity enrichment and therapy personnel are part of what it takes to run long-term care successfully with excellent patient outcomes. If this proposed rule passes as is in two years without including all of those staff, it will be harmful to patients, to staff and to the entire system. I have been an occupational therapy assistant in long-term care for over five years. This was my choice: I had worked in other settings, and I ultimately decided that long-term care was where I valued what I contribute. I treat patients of all kinds, with a wide range of diagnoses and histories, short-term and long-term alike, in a setting that is both subacute and long-term. Each patient's distinct occupational profile is important to me, and I keep it in mind in every treatment. Staffing is already a problem. My facility and its sister facilities are together using every opportunity, every program and every platform to hire full-time staff and keep them. Openings at all levels have not been filled. In therapy as well, long-term care centers have trouble finding and retaining OTs, OTAs, PTs, PTAs and SLPs. Even with every effort, we do not have a full staff, and that is frustrating enough. This rule would make it worse, particularly if it lacks funding. I ask that you listen to and engage with those who oppose it, and that you reconsider the rule.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "I am writing to ask that this proposed rule be reconsidered. For more than five years I have worked in long-term care as an occupational therapy assistant. I had worked in other settings before choosing this career path, and I ultimately decided that long-term care was where I appreciated my contributions. I treat patients of all kinds, with varied diagnoses and histories. Our setting is both subacute and long-term, and with short-term and long-term patients alike, I consider each person's unique occupational profile during every treatment. That is important to me. Staffing is already hard. My facility and its sister facilities are collectively using every opportunity, program and platform to hire and retain full-time staff, and openings still remain at all levels. Even therapy positions are difficult to fill and keep filled at long-term care centers, whether OT, OTA, PT, PTA or SLP. We are not at full staff regardless of every effort, and that is frustrating enough. With the passing of this rule, it will become even worse, especially if the rule is unfunded. If it passes as is in two years and does not include all the staff it takes to run long-term care successfully with excellent patient outcomes, such as therapy, social work and activity enrichment personnel, it will be detrimental to the patients, the staff and the entire system. Please listen to and engage with those opposed to this rule.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "Long-term care is where I chose to be. I've worked in other settings, and ultimately I decided I appreciated my contributions in long-term care, so I made it my career. I've now been an occupational therapy assistant in long-term care for over five years. I want to share what I'm seeing as you consider this proposed rule. At my facility, which along with its sister facilities is using every opportunity, every program and every platform to hire and keep full-time staff, there are still openings at all levels. The therapy community is in the same position; long-term care centers find it hard to recruit and retain OTs, OTAs, PTs, PTAs and SLPs. We don't have a full staff, whatever effort we make, and honestly that's frustrating enough. My patients come with all sorts of diagnoses and histories, short term and long term, in a subacute and long-term setting. Each one's unique occupational profile is important to me, and I consider it in every treatment. If this rule passes, the staffing picture will get even worse, especially if it's unfunded. If it passes as is in two years without including all the staff it takes to successfully run long-term care with excellent patient outcomes, like therapy, social work and activity enrichment personnel, it will be detrimental to patients, to staff and to the whole system. I'm asking you to listen to and engage with those of us opposed to this rule. Please reconsider it.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "The proposed rule concerns me as an occupational therapy assistant with over five years in long-term care. Before entering long-term care, I worked in other settings; I ultimately chose this career path because I came to appreciate my contributions here. The patients I see range widely in diagnosis and history. Working in a subacute and long-term setting, I treat both short-term and long-term patients, and during every treatment I consider each patient's unique occupational profile, which is important to me. My current facility and its sister facilities are collectively using every opportunity, every program and every platform to hire and retain full-time staff. Nonetheless, there are openings at all levels. Within therapy, too, long-term care centers have difficulty finding and retaining occupational therapists, occupational therapy assistants, physical therapists, physical therapist assistants and speech-language pathologists. Regardless of every effort, we are not fully staffed, and this is frustrating enough. Passage of the rule will make it worse, particularly if it is unfunded. If the rule passes as is in two years without including all the staff it takes to successfully run long-term care with excellent patient outcomes, namely therapy, social work and activity enrichment personnel, the result will be detrimental to patients, to staff and to the entire system. I ask you to listen to and engage with those who are opposed, and I ask you to reconsider this rule.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "Even therapy staff are hard to come by in long-term care. Centers struggle to find and keep OTs, OTAs, PTs, PTAs and SLPs on staff. I know this as an occupational therapy assistant who has worked in long-term care for more than five years. This is a career I chose after working in other settings, once I ultimately decided I appreciated my contributions in long-term care. I see all sorts of patients, with varying diagnoses and histories, both short-term and long-term, in this subacute and long-term setting. During every treatment I consider each patient's unique occupational profile; it is important to me. Where I currently work, the facility and its sister facilities are using every opportunity, program and platform to hire and retain full-time staff. Still, there are openings at all levels. We are not fully staffed regardless of every effort, and that is frustrating enough. With this proposed rule, it will become even worse, especially if it is unfunded. If this rule passes as is in two years, not including all the staff it takes to successfully run long-term care with excellent patient outcomes, such as therapy, social work and activity enrichment personnel, it will be detrimental to the patients, the staff and the entire system. I am asking you to listen to and engage with those who are opposed to this rule. Please reconsider it.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "After working in other settings, I picked long-term care as my career, because I ultimately decided I valued what I contribute there. I've now been an occupational therapy assistant in long-term care for five-plus years, and I'm writing about the proposed rule. I see all kinds of patients, with many different diagnoses and histories. Some are short-term and some are long-term, since this is a subacute and long-term setting, and for every one of them I think about their own occupational profile during each treatment. That matters to me. Staffing is my worry. Right now my facility, together with its sister facilities, is using every opportunity, every program and every platform available to hire and hold onto full-time staff. There are still openings at every level. Therapy staff are hard to find and keep at long-term care centers too, whether OTs, OTAs, PTs, PTAs or SLPs. We're short-staffed in spite of every effort, and that's frustrating enough. This rule will make it worse, especially if it's unfunded. If it's passed unchanged in two years and doesn't take into account all the staff it takes to run long-term care successfully, with excellent patient outcomes, like therapy, social work and activity enrichment staff, it will be harmful to patients, to staff and to the entire system. Please listen to the people who are against this rule and engage with them. I'm asking you to reconsider it.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "If this rule passes unfunded, the staffing problems I already see will get worse. I am an occupational therapy assistant and have worked in long-term care for more than five years, a career I chose after working in other settings because I ultimately decided I appreciated my contributions here. I see patients of all sorts, with many diagnoses and histories, both short-term and long-term, in this subacute and long-term setting. I consider each patient's unique occupational profile during every treatment, and it is important to me. The facility where I work, together with its sister facilities, is using every opportunity, every program and every platform to hire and retain full-time staff, and still there are openings at all levels. Long-term care centers find it difficult to recruit and keep therapy staff as well, including OTs, OTAs, PTs, PTAs and SLPs. We do not have a full staff despite every effort, and that is frustrating enough. Passing this proposed rule will make it worse, and especially so without funding. If the rule passes as is in two years without including all the staff it takes to successfully run long-term care with excellent patient outcomes, including therapy, social work and activity enrichment personnel, it will be detrimental to the patients, to the staff and to the entire system. I ask you to listen to and engage with those who oppose this rule. Please reconsider it.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.674497+00:00"
+}

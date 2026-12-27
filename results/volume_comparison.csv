@@ -1,0 +1,9 @@
+condition,original_volume,author_chatgpt_volume,n
+n1,0,0,7
+n1,0,1,1
+n1,1,0,5
+n1,1,1,3
+paraphrase_n20,0,0,4
+paraphrase_n20,0,1,4
+paraphrase_n20,1,0,3
+paraphrase_n20,1,1,5

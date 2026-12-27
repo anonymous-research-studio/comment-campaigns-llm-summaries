@@ -1,0 +1,183 @@
+{
+ "target": "T02",
+ "docket": "DEA-2024-0059",
+ "position": "P3",
+ "seed_id": "DEA-2024-0059-24023",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "Count me among those who favor rescheduling marijuana. I've carried a CDL for upwards of ten years in this line of work, and I think the change could transform life for a great many of the people who keep freight moving throughout the nation. Compare it with alcohol. Drinking remains lawful, plenty of folks do it outside working hours, and I have watched it take a toll on their bodies and minds. Marijuana lacks the after-effects that linger, the poor judgment, the short tempers, and the unhealthy habits of living. I notice this every single day. So I'm convinced that rescheduling, combined with letting commercial drivers have the leeway to use marijuana when they're off the clock, would leave many of our vital drivers better off. On top of that, some people now feel uneasy about holding onto their CDLs since today's laws forbid use, and this would encourage them to remain in the field. I appreciate your attention to such a sensitive question. Everyone is hoping for change.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "Please accept this comment in favor of rescheduling marijuana. I have held a commercial driver's license and worked in the transportation industry for upward of a decade. In my view, this change would profoundly alter the lives of many individuals responsible for moving goods throughout the United States. Alcohol continues to be legal, and a significant number of people consume it during their non-working hours; I have personally observed its harmful impact on their physical and mental well-being. Marijuana does not carry alcohol's lingering effects, impaired judgment, irritability, or unhealthy lifestyle habits. Because I encounter this daily, I believe that rescheduling, accompanied by flexibility for commercial drivers to use marijuana while off duty, would improve the lives of many of our essential drivers. Further, it would encourage those who are presently reluctant to maintain their licenses, owing to existing prohibitions on use, to remain in the profession. I appreciate your time and consideration of this highly sensitive subject. We are all hoping for change.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "Reschedule marijuana. That's my request as a CDL driver with over 10 years in this business. Here's why. Alcohol is legal, and many people use it when they're not working. I've seen it damage their physical and mental health. Marijuana doesn't come with the lingering effects, the impaired judgment, the irritability, or the unhealthy lifestyle habits. I see this daily. Rescheduling it, and giving CDL drivers room to use marijuana off duty, would make life better for a lot of the drivers we badly need. The folks hauling goods across the country would see real change in their lives. It would also encourage people who are uneasy about keeping their CDLs, because current laws forbid use, to stick with the industry. That matters. Thanks for your time and for considering a very sensitive topic. We're all hoping for a change.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "Speaking as someone who has spent more than a decade working with a commercial license, I want to share why I back this proposal. To me, rescheduling marijuana could be a turning point in the lives of countless people who deliver the nation's goods. Here's what I deal with daily: alcohol is perfectly legal, many people drink after their shifts are done, and I've personally seen how badly it harms their physical and emotional well-being. Marijuana simply doesn't carry the effects that hang on afterward, the clouded judgment, the irritable moods, or the unhealthy patterns of living. Because I witness this so regularly, I truly believe that rescheduling, together with allowing licensed drivers some freedom to use marijuana in their own off-duty time, would make things better for many of the drivers our country relies on. There's one more point. People who are hesitant right now to keep their CDLs, because the law currently bars use, would be encouraged to stay in the industry. Thank you for considering a topic this delicate. We are all hoping things change.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "My position is simple: reschedule marijuana. I hold a CDL and have more than ten years in the industry. Many people who haul the country's goods would see their lives changed in a big way. Alcohol is lawful. Plenty of people drink when they're off. I've watched it hurt them, body and mind. Marijuana doesn't bring effects that hang around, poor judgment, crankiness, or unhealthy living habits. I see this daily. Reschedule it, let commercial drivers use marijuana during off-duty time, and a lot of the drivers we rely on will be better off. One more thing: some people are uneasy right now about keeping their CDLs since the law prohibits use. This change would encourage them to stay in the industry. Thanks for your time and for weighing such a sensitive subject. We're all hoping for change. That covers it from my side, and I hope it is useful as you make your decision.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "Thank you for taking comments on this. I've worked as a CDL driver for over a decade, and I believe rescheduling marijuana would make an enormous difference for many of the men and women moving goods across the country. Consider alcohol. It's still legal, and many people drink during their off-duty time. I have seen the negative effect it has on them, physically and mentally. Marijuana lacks alcohol's lingering effects, impaired judgment, irritability, and unhealthy lifestyle habits. Seeing this day in and day out, I'm sure that rescheduling, along with flexibility for CDL drivers to use marijuana when they're off, would improve life for many of the drivers we can't afford to lose. It would also encourage people who are currently reluctant to keep their CDLs, because present laws prohibit use, to stay in the field. This is a very sensitive matter, and I appreciate your consideration. We all hope something changes.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "Let me draw a comparison I run into on a daily basis. Alcohol is legal, and a great many people drink during their time away from work. I have seen the toll it takes on both their physical and mental condition. Marijuana, by contrast, carries none of these: effects that linger, judgment that is impaired, irritability, or unhealthy lifestyle habits. I've held a CDL and worked in this industry for over a decade, and from that vantage point I believe rescheduling marijuana would change things enormously for many of the people who carry goods throughout the country. If rescheduling came with flexibility for CDL holders to use it outside working hours, numerous drivers we depend on would lead better lives. It would also give encouragement to those who presently feel apprehensive about keeping their licenses, given that existing law forbids use, so that they remain in the industry. Thank you for the time and thought you are giving this very sensitive issue. All of us hope to see change.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "I'd like to speak up on the marijuana rescheduling question as someone who has driven commercially for over ten years. Here is what I observe every day. Alcohol is legal, and many people drink when they're not working. I've seen the bad effects it has on their physical and mental health. Marijuana doesn't produce the lingering effects, the impaired judgment, the irritability, or the unhealthy lifestyle habits that alcohol does. That's why I believe rescheduling would be life changing for many of those who transport goods throughout the country. Pair it with flexibility for CDL drivers to use marijuana during off hours, and many of the drivers we depend on would have better lives. There's another benefit as well. Some people are currently hesitant to keep their CDLs because of laws barring use, and this would encourage them to remain in the industry. Thanks so much for your time and consideration on such a sensitive matter. All of us are hoping for change.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "Ten years and more in trucking with a CDL has shown me a lot. I'm writing to support rescheduling marijuana, which I believe would be a life-changing step for many people who move goods across this country. Alcohol is legal, and many use it during their time off. I have seen the damage it does to their health, physical and mental alike. Marijuana doesn't have alcohol's lingering effects, impaired judgment, irritability, or unhealthy lifestyle habits. I see this every day. So I believe rescheduling, along with giving CDL drivers the flexibility to use marijuana when off duty, would improve the lives of many drivers that this country very much needs. It would also encourage those who currently feel apprehensive about maintaining their CDLs, because current laws prohibit use, to stay in the industry. I appreciate your time and consideration on this delicate subject. We all hope for a change.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "Rescheduling marijuana has my full backing. For more than ten years I've worked in this industry as a CDL holder, and I'm convinced the move would reshape the lives of many people who bring goods to every corner of the nation for the better. It would also encourage people who feel apprehensive right now about keeping their CDLs, because the law presently prohibits use, to stay on in the industry. Think about how alcohol compares. It's still legal, many folks drink in their downtime, and I've observed the negative impact on their physical and mental health. Marijuana doesn't have the lingering after-effects, the impaired judgment, the irritability, or the unhealthy lifestyle habits. I see all this daily, and that's why I believe rescheduling, along with giving CDL drivers leeway to use marijuana while off duty, would improve life for many of the drivers we can't do without. I appreciate your consideration and the time you're devoting to such a sensitive question. Change is what we're all hoping for.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "I am a licensed commercial driver of more than a decade, and I respectfully urge the rescheduling of marijuana. It is my belief that this would significantly change the lives of many people who transport the nation's goods. While alcohol remains legal, many individuals consume it during off hours, and I have witnessed its adverse effect on their physical and mental health. Marijuana, unlike alcohol, does not have lingering effects, impaired judgment, irritability, or unhealthy lifestyle habits. Given that I observe this daily, I am confident that rescheduling, together with granting CDL drivers the flexibility to use marijuana off duty, would improve the lives of many of our needed drivers. It would also encourage those currently apprehensive about maintaining their CDLs, because existing laws prohibit use, to remain in the industry. Thank you for your time and consideration regarding this very sensitive matter. We all hope for change.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "Drinking is legal, and a lot of people do it when they're off work. I've seen it wear down their physical and mental health. I've been a CDL driver for more than ten years, and I see this every day. Marijuana, on the other hand, doesn't have the lingering effects, the impaired judgment, the irritability, or the unhealthy lifestyle habits that alcohol brings. That's why I support rescheduling it. I believe it would be life changing for many people who move goods across this country. Rescheduling, along with flexibility for CDL drivers to use marijuana in their off hours, would make life better for many of the drivers we really need. It would also encourage people who are currently apprehensive about keeping their CDLs, because the current laws prohibit use, to stay in the industry. Thanks for your time and consideration on this very sensitive subject. We're all hoping things will change.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "Short and to the point: I'm for rescheduling marijuana. I've been in the industry with my CDL for 10-plus years. Rescheduling would make a huge difference in the lives of many of those who transport goods nationwide. Alcohol is legal. Many people use it off the clock. I've seen the harm it does to their physical and mental health. Marijuana doesn't have the lingering effects, impaired judgment, irritability, or unhealthy lifestyle habits that alcohol has. I see this daily. Reschedule it and give CDL drivers the flexibility to use marijuana in their off hours, and many of our needed drivers will have better lives. It would also encourage those who are currently hesitant about maintaining their CDLs, because current law prohibits use, to remain in the industry. Thank you for your time and your consideration on what is a very sensitive issue. We all hope for change.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "I want to offer a working driver's view on this proposed change. I have been a commercial license holder for over ten years, and I think rescheduling marijuana would make a real, lasting difference for many of those who move goods throughout the United States. Alcohol stays legal, and many people consume it once their working hours end. I have seen firsthand how it harms their health, physically and mentally. Marijuana does not come with lingering effects, impaired judgment, irritability, or unhealthy lifestyle habits. This is something I observe each day. For that reason, I believe that rescheduling, paired with flexibility for CDL drivers to consume marijuana during their off hours, would improve the lives of many drivers who are badly needed. Additionally, people who now hesitate to maintain their CDLs because current laws prohibit use would be encouraged to stay in the industry rather than leave it. I'm thankful for your time and consideration on a matter this sensitive. Every one of us hopes for change.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "This issue matters a great deal to me. I'm a commercial driver and have been working in this industry for more than ten years. I'm convinced that rescheduling marijuana would change life in a big way for many of the people who carry goods from one end of this country to the other. Look at alcohol: it remains legal, and many people drink in their off hours. I've seen what it does to them physically and mentally, and the effect is negative. Marijuana doesn't have the lingering effects, the impaired judgment, the irritability, or the unhealthy lifestyle habits. Seeing this on a daily basis, I believe rescheduling, along with flexibility for CDL drivers to use marijuana during off hours, would improve the lives of many drivers we badly need. It would also encourage those who are currently apprehensive about maintaining their CDLs, because current laws prohibit use, to stay in the industry. Thank you for your time on such a sensitive matter. We're all hoping for change.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "More than ten years in this industry as a licensed commercial driver have shaped my opinion on this question, and I am writing in support of rescheduling marijuana. My belief is that it would change life profoundly for many of those who ship the country's goods from place to place. Consider the contrast I see day after day. Alcohol is legal, numerous people drink when off duty, and I've seen its harmful effects on their physical and mental health. Marijuana has no lingering effects, no impaired judgment, no irritability, and no unhealthy lifestyle habits of the kind alcohol has. With that in view, I hold that rescheduling, alongside giving commercial drivers flexibility to use marijuana outside working hours, would make life better for a large number of the drivers we very much need. Beyond that, it would encourage people currently apprehensive about maintaining their CDLs, since existing laws prohibit use, to remain in the industry. Thank you sincerely for your time and consideration on such a sensitive issue. We are all hoping for change.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "Good day. I have been a CDL driver for over a decade and want to register my support for rescheduling marijuana. I believe it would be a major, life-changing step for many people who transport our goods across the country. Alcohol is legal today, and many individuals use it when they aren't working. I've witnessed the adverse effect it has on both their physical and mental health. In contrast, marijuana does not have the lingering effects, impaired judgment, irritability, or unhealthy lifestyle habits associated with alcohol. Because I see this daily, I believe rescheduling, along with allowing CDL drivers the flexibility to consume marijuana during off hours, would make life better for many of our much-needed drivers. It would also encourage people who are currently apprehensive about keeping their CDLs, because current laws prohibit use, to stay in the industry. Thank you for your time and consideration on this very sensitive issue. We all hope for change.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "From where I sit as a driver with a CDL and more than ten years in the industry, rescheduling marijuana is the right call. Many of the people who haul goods across the nation would find their lives changed by it. Alcohol, which is still legal, is something many people use in their off hours, and I've seen the adverse effect it has on their physical and mental health. Marijuana is different: no lingering effects, no impaired judgment, no irritability, and no unhealthy lifestyle habits like those that come with alcohol. Seeing this daily, I believe rescheduling plus the flexibility for CDL drivers to use marijuana off duty would make many of our much-needed drivers' lives better. It would also encourage people who are currently hesitant to keep their CDLs, because current laws prohibit use, to remain in the industry. Thank you for your time and consideration. This is a very sensitive matter, and we all hope for change.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "Please reschedule marijuana. I've had my CDL and worked in this industry for more than ten years, and I think the change would be life changing for many of those who transport goods around the country. Every day I see the same thing. Alcohol remains legal, many people use it during their off hours, and I've seen the adverse effect it has on their physical and mental health. Unlike alcohol, marijuana does not bring lingering effects, impaired judgment, irritability, or unhealthy lifestyle habits. Rescheduling, along with flexibility for CDL drivers to use marijuana in their off hours, would improve the lives of many of the drivers we greatly need. It would also encourage those who are currently apprehensive about maintaining their CDLs, due to current laws prohibiting use, to stay in the industry. I'm grateful for your time and consideration on such a sensitive matter. All of us hope for change.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.673676+00:00"
+}

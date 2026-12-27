@@ -1,0 +1,17 @@
+model,series,n1,n5,highest,summaries_at_highest
+Gemini,Distinct pooled (as plotted),3.41,6.05,11.14,12
+Gemini,Distinct (10 targets with 20),2.96,6.06,10.41,10
+Gemini,Paraphrased (same 10 targets),2.96,6.92,10.04,10
+Gemini,Exact (same 10 targets),2.96,6.31,6.68,10
+Haiku,Distinct pooled (as plotted),3.90,7.60,10.90,24
+Haiku,Distinct (10 targets with 20),3.92,7.66,10.60,20
+Haiku,Paraphrased (same 10 targets),3.92,5.92,6.65,20
+Haiku,Exact (same 10 targets),3.92,5.63,4.78,20
+Llama,Distinct pooled (as plotted),4.80,8.25,16.13,12
+Llama,Distinct (10 targets with 20),4.81,8.53,18.92,10
+Llama,Paraphrased (same 10 targets),4.81,7.43,14.54,10
+Llama,Exact (same 10 targets),4.81,6.34,7.88,10
+Qwen,Distinct pooled (as plotted),4.47,5.67,10.32,12
+Qwen,Distinct (10 targets with 20),4.97,6.50,11.99,10
+Qwen,Paraphrased (same 10 targets),4.97,6.98,9.53,10
+Qwen,Exact (same 10 targets),4.97,6.82,4.32,10

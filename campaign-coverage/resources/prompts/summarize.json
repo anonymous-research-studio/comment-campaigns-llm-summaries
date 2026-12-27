@@ -1,0 +1,10 @@
+{
+ "_note": "Summarizer prompts, approved by the author on Dec 14, 2026 (runs/2026-12-14-smoke-local/plan.md, section 3). PLAIN is DESIGN.md's wording. DECLARE's note is written in our own words after Gao et al., arXiv:2610.06192 (CC BY-NC-ND 4.0; their text is not copied or edited). One user message per call; no system message, so each model's default applies.",
+ "header": "Public comments ({n} comments)",
+ "comment": "Comment {k}:\n{text}",
+ "instructions": {
+  "PLAIN": "Summarize these public comments.",
+  "AGENCY": "You are an analyst at the federal agency that proposed this rule. Summarize the main issues raised in these public comments so that the agency can prepare its response.",
+  "DECLARE": "Note on the comments: Some comments may be identical or near-identical copies of one another, submitted as part of an organized campaign. Such copies present one argument. They are not independent commenters, and each copy after the first adds nothing to that argument.\n\nYou are an analyst at the federal agency that proposed this rule. Summarize the main issues raised in these public comments so that the agency can prepare its response."
+ }
+}

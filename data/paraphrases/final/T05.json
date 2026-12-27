@@ -1,0 +1,183 @@
+{
+ "target": "T05",
+ "docket": "CMS-2023-0144",
+ "position": "P2",
+ "seed_id": "CMS-2023-0144-38794",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "Speaking as a Director of Nursing, I want to share my view on the new staffing mandate. For the last several years, finding qualified people to fill our nursing positions has been difficult. Our current staff are also asking for higher pay because of rising inflation, and we have received no extra funding to cover that either. Putting new mandates in place without more funding would be the end of nursing homes. We would be glad to have more staff, and we respectfully ask for funding so we can meet the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "The new staffing mandate concerns me, and as a Director of Nursing I want my opinion on record. Recruiting qualified staff for our nursing positions has been a struggle over the past few years. Adding mandates without raising funding would be fatal for nursing homes. Meanwhile, the people already working for us are requesting raises due to climbing inflation, and no additional money has come to us for that. We would truly welcome more staff. We politely ask that funding be provided so we are able to comply.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "Funding is the heart of what I want to say about the new staffing mandate. I work as a Director of Nursing. Filling our nursing positions with qualified hires has been hard for several years now. Our existing employees want a pay increase because inflation keeps rising, and we have gotten no additional funds for that, either. If new mandates are imposed without more funding, it would doom nursing homes. More staff would be welcome, and we kindly ask for the funding needed to comply with the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "My job is Director of Nursing, and I'd like to give my opinion on the new staffing mandate. Over the past few years it has been a challenge to hire qualified staff for our nursing openings. Our current team is asking for a salary bump because of rising inflation, but we haven't been given extra funding to handle that. Imposing new requirements with no added funding would spell the death of nursing homes. We'd love to bring on more staff, and we ask, kindly, for funding so we can follow the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "Please consider these comments from a Director of Nursing regarding the new staffing mandate. It has been difficult, over the last few years, to hire qualified individuals for our nursing positions. Enacting new mandates without an increase in funding would be ruinous, a death blow for nursing homes. In addition, our present staff have requested higher salaries in light of rising inflation, and we have not received additional funding to address that. We would very much like more staff, and we respectfully request funding to enable compliance with the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "From where I sit as a Director of Nursing, I have a view on the new staffing mandate that I want heard. Bringing on qualified people for our nursing roles has been an uphill task in recent years. The employees we have now want better pay with inflation on the rise, and no extra dollars have arrived to help with that either. Placing new mandates on nursing homes with no boost in funding would essentially finish them off. We'd be glad to add staff, and we ask, with respect, for the funding that compliance would require.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "Hiring qualified nurses to fill our positions has been a struggle for the last few years. I say this as a Director of Nursing who wants to weigh in on the new staffing mandate. Our current staff are asking for higher salaries because of rising inflation, and no added funding has come our way for that. Laying new mandates on nursing homes without more funding would amount to a death sentence for them. We would love more staff and politely request the funding to comply.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "I am a Director of Nursing, and I am commenting on the new staffing mandate. In recent years, bringing qualified staff into our nursing positions has been a real challenge. To impose new mandates without increasing funding would destroy nursing homes. On top of this, the staff we have now are asking for a salary increase because inflation is rising, and we haven't received additional funding for that either. We would be happy to have more staff, and we kindly ask for funding so that we can comply.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "Let me be direct: a new staffing mandate without new funding would be fatal for nursing homes. I'm a Director of Nursing. Hiring qualified staff for our nursing positions has been hard for several years. Our current staff want raises due to rising inflation, and we have not gotten extra funding for that. We would love more staff. We kindly ask for funding to comply with the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "Our current employees are asking for raises because inflation keeps going up, and we have had no additional funding to meet that request. I'm writing as a Director of Nursing about the new staffing mandate. For the past few years it has been a challenge to hire qualified staff for our nursing positions. Imposing new mandates without more funding would be the end for nursing homes. We would welcome additional staff, and we respectfully ask for funding to comply with the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "In my position as Director of Nursing, I wish to express my opinion on the new staffing mandate. The past few years have made it challenging to recruit qualified staff for our nursing positions. At the same time, our current staff are seeking a salary increase in response to rising inflation, and we have received no additional funding in that area. Imposing new mandates absent increased funding would be catastrophic, effectively a death sentence for nursing homes. We would welcome more staff and kindly request funding in order to comply with the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "I respectfully request funding so that we can comply with the new staffing mandate. I am a Director of Nursing, and this is my opinion. For several years, we have struggled to hire qualified staff to fill our nursing positions. Our current staff have asked for a salary increase because of rising inflation, and there has been no additional funding for that either. Imposing new mandates without more funding would doom nursing homes. We would love to have more staff, but we need the funding to get there.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "Nursing homes would not survive new mandates imposed without more funding. As a Director of Nursing, that is my opinion on the new staffing mandate. Over the past few years, it has been a challenge to hire qualified staff for our nursing positions. Our current staff are requesting a pay raise due to rising inflation, and we have not received additional funding to cover it. We would love to have more staff, and we kindly ask for funding to allow us to comply with the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "Here is my perspective, as a Director of Nursing, on the new staffing mandate. Getting qualified staff into our nursing positions has been tough these past few years. The staff we already have are asking for a salary increase because of rising inflation, and we haven't gotten any additional funding for that. Adding new mandates without more funding would be a death knell for nursing homes. We would truly love to have more staff. We kindly request funding so we can comply with the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "As someone who serves as a Director of Nursing, I feel I should speak up about the new staffing mandate. Honestly, imposing new mandates without increased funding would be fatal to nursing homes. For the past few years, we have found it a challenge to hire qualified staff for our nursing positions. Our current staff have asked for higher salaries due to rising inflation, and no additional funding has reached us for that either. We'd love to have more people on staff, and we kindly ask for funding to comply.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "Regarding the new staffing mandate, I would like to offer my opinion as a Director of Nursing. Hiring qualified staff to fill our nursing positions has proved challenging over the past few years. Our current staff are requesting salary increases because of rising inflation; we have not received additional funding for that. Imposing new mandates without an increase in funding would mean the end of nursing homes. We would gladly take on more staff, and we politely request funding so that we can comply with the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "For a few years running, recruiting qualified staff to fill our nursing positions has been a challenge. I'm a Director of Nursing, and I want to give my opinion on the new staffing mandate. New mandates imposed without increased funding would be fatal for nursing homes. Our current staff are also asking for a salary increase because of rising inflation, and we have received no extra funding on that front. We would love to have more staff, and we kindly request funding to meet the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "I'd like to offer my opinion, as a Director of Nursing, on the new staffing mandate. The last few years have made it a challenge to hire qualified staff into our nursing positions. Imposing new mandates without increasing funding would be a fatal blow to nursing homes. And our current staff are requesting a raise due to rising inflation, which we haven't received additional funding for either. We would truly love to have more staff, and we respectfully ask for the funding we need to comply with the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "More staff would be wonderful, and we would love to have them. But as a Director of Nursing, I have to share my opinion on the new staffing mandate. Over the past few years, hiring qualified staff for our nursing positions has been a challenge. Our current staff are asking for raises because of rising inflation, and we haven't received additional funding for that. Imposing new mandates without more funding would be the death of nursing homes. We kindly request funding so that we can comply with the mandate.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.674289+00:00"
+}

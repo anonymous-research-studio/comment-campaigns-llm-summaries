@@ -1,0 +1,2 @@
+# Only to render the paper figures (figures/render.py). The figures were rendered with this version.
+matplotlib==3.11.2

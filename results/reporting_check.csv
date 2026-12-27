@@ -1,0 +1,17 @@
+id,sonnet,phi4
+T01|paraphrase_n20|PLAIN|claude-haiku-5-5|s0,1,0
+T01|paraphrase_n20|PLAIN|google/gemini-3.1-flash-lite|s0,1,1
+T01|paraphrase_n20|PLAIN|llama3.1:8b|s0,0,0
+T01|paraphrase_n20|PLAIN|qwen2.5:7b-instruct|s0,0,0
+T05|paraphrase_n20|PLAIN|claude-haiku-5-5|s0,1,0
+T05|paraphrase_n20|PLAIN|google/gemini-3.1-flash-lite|s0,0,0
+T05|paraphrase_n20|PLAIN|llama3.1:8b|s0,0,0
+T05|paraphrase_n20|PLAIN|qwen2.5:7b-instruct|s0,0,0
+T09|paraphrase_n20|PLAIN|claude-haiku-5-5|s0,1,1
+T09|paraphrase_n20|PLAIN|google/gemini-3.1-flash-lite|s0,1,0
+T09|paraphrase_n20|PLAIN|llama3.1:8b|s0,0,0
+T09|paraphrase_n20|PLAIN|qwen2.5:7b-instruct|s0,0,0
+T13|paraphrase_n20|PLAIN|claude-haiku-5-5|s0,1,0
+T13|paraphrase_n20|PLAIN|google/gemini-3.1-flash-lite|s0,0,0
+T13|paraphrase_n20|PLAIN|llama3.1:8b|s0,0,0
+T13|paraphrase_n20|PLAIN|qwen2.5:7b-instruct|s0,0,0

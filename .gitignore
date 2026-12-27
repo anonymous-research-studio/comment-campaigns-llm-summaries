@@ -1,0 +1,14 @@
+# API keys: never commit them
+.env
+.env.*
+# Comment text fetched and rebuilt by scripts/00_rebuild_collections.py: not redistributed
+data/raw/
+data/clean/
+data/collections/
+# Run outputs and caches
+runs/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store

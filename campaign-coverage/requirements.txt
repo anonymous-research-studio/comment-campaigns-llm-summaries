@@ -1,0 +1,7 @@
+anthropic>=2.9
+openai>=3.52
+datasketch>=1.6
+numpy>=2.0
+scipy>=1.11
+openpyxl>=3.1  # step 05 confirmation sheet
+pytest>=8  # tests only

@@ -1,0 +1,183 @@
+{
+ "target": "T04",
+ "docket": "DEA-2024-0059",
+ "position": "P8",
+ "seed_id": "DEA-2024-0059-31447",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "My request is simple: deschedule marijuana rather than reschedule it. First, thank you for accepting public input on this proposal about where marijuana stands under federal controlled substances law. I welcome the administration's move to revisit the Schedule I designation, which was not a proper fit for marijuana. Still, I am seriously troubled that rescheduling falls short, because marijuana would stay against federal law under that change. Our national approach of treating marijuana as a crime has failed, and now is the moment to bring it to a close by lifting marijuana off the drug schedules altogether. I call on the agency to revisit what it has proposed and to put out a new rule that takes marijuana off the schedules.",
+   "round": 4,
+   "checker": "fail",
+   "author": "pass",
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "Please accept this comment concerning the proposed rule addressing marijuana's status under the federal controlled substances statute. I recognize and value the administration's work to revisit the improper listing of marijuana in Schedule I. Nevertheless, I hold serious reservations that rescheduling does not go far enough. Under such a change, marijuana would remain unlawful under the statute. In my view, the moment has come to abandon the nation's unsuccessful policy of criminalization, and that requires removing marijuana from every schedule. I respectfully request that the agency reconsider the proposal and instead publish a new rule descheduling marijuana.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "Rescheduling is not enough. I appreciate that the administration is rethinking marijuana's Schedule I placement, which never fit, and I thank the agency for letting the public comment on this proposed rule. But my concern runs deep: shifting marijuana to another schedule keeps it illegal under federal controlled substances law. Our country's policy of criminalizing marijuana has failed, and the way to end it is to remove marijuana from the drug schedules altogether. I ask the agency to reconsider and issue a new rule that deschedules it.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "I want to begin by saying how much I value being able to comment on this proposal. I'm glad the current administration is reconsidering whether marijuana belongs in Schedule I; that label was always inappropriate. What troubles me deeply, though, is that rescheduling stops short. It would keep marijuana illegal under the federal controlled substances law. I believe it's time we ended the failed criminalization policy in this country, and doing that means pulling marijuana off the schedules completely. I'm asking the agency to rethink this rule and put forward a new one that deschedules marijuana.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "My central concern with this proposal is that rescheduling marijuana is insufficient. To be fair, I do appreciate the administration's effort to revisit marijuana's classification in Schedule I, which is not appropriate for it, and I am thankful for the opportunity to submit a comment. But a new schedule would still keep marijuana illegal under federal controlled substances law. This nation's criminalization policy has failed, and it is time to end it by fully removing marijuana from the drug schedules. I urge the agency to reconsider and adopt a new rule descheduling marijuana.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "The decision to revisit marijuana's Schedule I status is a welcome one, and I give the administration credit for it. That classification has been inappropriate. I also appreciate the opportunity to comment on the agency's proposed rule. However, I am deeply concerned that rescheduling is not adequate. Marijuana would still be illegal under the federal controlled substances law. Rather than keep it that way, we should end the country's failed criminalization policy by removing marijuana from the drug schedules entirely. I urge the agency to reconsider its proposal and issue a new rule to deschedule marijuana.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "With respect to the pending proposal on marijuana's standing under the federal controlled substances statute, I offer the following views and thank the agency for receiving them. The administration's willingness to reexamine marijuana's improper Schedule I placement merits acknowledgment. My serious concern, however, is that rescheduling would prove inadequate, since marijuana would continue to be unlawful under the statute. This nation's criminalization policy has not succeeded, and the hour has come to end it by striking marijuana from all of the statute's drug schedules. I therefore ask the agency to revisit its proposal and issue a replacement rule that deschedules marijuana.",
+   "round": 3,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "Marijuana does not belong in Schedule I, and I'm pleased that the administration is reconsidering that inappropriate classification. I'm also thankful for the chance to comment on this proposal regarding marijuana's status under federal controlled substances law. That said, I have deep concerns that rescheduling just isn't sufficient. It would leave marijuana illegal under that law. This country's criminalization policy has been a failure, and it's time to end it by taking marijuana completely off the drug schedules. Please reconsider the proposed rule and issue a new rule descheduling marijuana.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "Criminalizing marijuana has been a failed policy in this country, and it is time to bring it to an end. The way to do that is to remove marijuana completely from the federal drug schedules, not to keep it illegal under controlled substances law. I appreciate the administration's work to reconsider marijuana's Schedule I listing, which is inappropriate, and I'm grateful for this opportunity to comment. But I am deeply concerned that rescheduling is insufficient. I urge the agency to reconsider its proposal and issue a new rule that deschedules marijuana.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "Although the proposed rule moves in a direction I welcome, I must register strong concern regarding its adequacy. I commend the administration for reexamining marijuana's classification under Schedule I, which is unsuitable, and I am grateful for the occasion to provide input. Rescheduling, however, would leave marijuana prohibited under federal controlled substances law. The time has arrived to conclude this nation's unsuccessful criminalization policy, and the appropriate means is the complete removal of marijuana from the drug schedules. Accordingly, I urge the agency to reconsider its proposal and promulgate a new rule descheduling marijuana.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "I appreciate being able to submit my views on the proposed rule concerning marijuana's status under federal controlled substances law. It's a good thing that the administration is reconsidering marijuana's classification in Schedule I, which I see as inappropriate. Even so, I'm deeply worried that rescheduling is not enough. Under a reschedule, marijuana would remain illegal under that law. I think the time has come to end this country's failed policy of criminalization, and the way to do so is complete removal from the drug schedules. Please reconsider and issue a new rule descheduling marijuana.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "Speaking plainly: I'm deeply concerned that rescheduling marijuana won't do enough. Yes, it's good that the administration is taking another look at the Schedule I listing, which was wrong for marijuana, and I'm glad I can comment. But a new schedule still keeps marijuana illegal under federal controlled substances law. Criminalization has failed this country. It's time to end it, and that means taking marijuana off the drug schedules entirely. I'm asking the agency to reconsider the proposed rule and replace it with one that deschedules marijuana.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "Federal law would still make marijuana illegal if this proposed rule took effect, and that is my deep worry. Rescheduling simply isn't sufficient. I do thank the agency for opening this up to comment, and I credit the administration for reconsidering a Schedule I label that doesn't suit marijuana. But criminalization has been a failure in this country, and it should end now. The way to end it is to pull marijuana off the drug schedules entirely. Please rethink the proposal and issue a new rule descheduling it.",
+   "round": 3,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "It's good to see the administration reconsidering marijuana's placement in Schedule I. That classification was inappropriate, and I appreciate the effort. I'm also thankful to have the chance to comment on this proposed rule. But I'll be honest: I'm deeply concerned that rescheduling doesn't go far enough. It keeps marijuana illegal under federal controlled substances law. Criminalization has been a failed policy for this country, and it's time to end it by taking marijuana off the drug schedules entirely. Please reconsider the proposal and issue a new rule to deschedule marijuana.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "Shifting marijuana from one schedule to another strikes me as a half-measure, and that troubles me greatly. Under such a change, it would continue to be prohibited by federal controlled substances law. I am glad the administration has chosen to reexamine the Schedule I listing, an unsuitable designation for marijuana, and I value having a say on this proposal. Yet the country's effort to criminalize marijuana has not worked, and it ought to be brought to an end through full removal of marijuana from the federal drug schedules. For these reasons, I ask that the agency take a second look at its proposed rule and replace it with one that deschedules marijuana.",
+   "round": 4,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "I write in response to the agency's proposed rule on the status of marijuana under federal controlled substances law, and I am thankful for the chance to do so. The administration's efforts to revisit marijuana's inappropriate classification in Schedule I are appreciated. Nonetheless, I am deeply concerned about the insufficiency of rescheduling, which would keep marijuana illegal under that law. It is time for this country to end its failed criminalization policy by fully removing marijuana from the drug schedules. I urge the agency to reconsider and issue a new rule to deschedule marijuana.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "Descheduling, not rescheduling, is what's needed. I'm thankful for the opportunity to comment and I appreciate the administration's efforts to reconsider marijuana's Schedule I classification, which is inappropriate. But I have deep concerns that rescheduling is insufficient. It would still keep marijuana illegal under federal controlled substances law. This country's policy of criminalization has failed, and it's time to end it by removing marijuana from the drug schedules completely. I urge the agency to reconsider its proposed rule and to issue a new rule that deschedules marijuana.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "Grateful as I am for the chance to share my view, I have to say that the proposed rule leaves me deeply concerned. Moving marijuana to a different schedule would not be sufficient; under federal controlled substances law it would remain illegal. I do value the administration's effort to reconsider the Schedule I classification, which is an inappropriate one for marijuana. Yet our nation's failed criminalization policy needs to end, and complete removal of marijuana from the drug schedules is how to accomplish that. I urge the agency to reconsider its proposal and issue a new rule descheduling marijuana.",
+   "round": 3,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "I'd like to add my voice during this comment period, and I'm grateful for the chance. The administration deserves recognition for reconsidering the Schedule I classification of marijuana, which is inappropriate. My deep concern is that rescheduling does not suffice. Marijuana would remain illegal under federal controlled substances law if it were simply moved to another schedule. In my opinion, it's time to end the nation's failed approach of criminalization by fully removing marijuana from the drug schedules. I respectfully ask the agency to reconsider the proposed rule and adopt a new one descheduling marijuana.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.674080+00:00"
+}

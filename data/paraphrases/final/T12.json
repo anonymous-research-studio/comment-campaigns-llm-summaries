@@ -1,0 +1,183 @@
+{
+ "target": "T12",
+ "docket": "DEA-2023-0029",
+ "position": "P5",
+ "seed_id": "DEA-2023-0029-39399",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "Adderall, which I take for ADHD, has truly transformed things for me. My condition touches nearly every part of my daily life, and this medication helps me keep it under control. Still, getting hold of it should not be such a struggle. Telehealth has been a lifeline, and losing it would push many people like me backward in our efforts to function well. Please withdraw this rule; these medications are essential to us.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "I am writing to ask the agency to withdraw the proposed rule. As someone with ADHD, I take Adderall, and it has made an enormous difference for me. The disorder affects almost every aspect of my day, and the medication helps me handle it. Obtaining these treatments ought not to be so hard. Telemedicine has served as a crucial support, and removing it would set many of us back as we work toward functioning properly. These medicines are vital.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "Please pull this rule. I have ADHD and take Adderall for it, and honestly it has changed everything for me. ADHD affects just about every part of my day, and the medicine helps me manage that. It should not be this hard to get these prescriptions. Virtual care has been a lifeline. Take it away and a lot of us will lose ground on the path to functioning the way we need to. We depend on these medications.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "Telemedicine has been something many of us with ADHD truly rely on, and I hope it stays that way. I take Adderall for my ADHD, and it has been a turning point for me, helping me cope with a disorder that reaches into nearly every corner of my day. Access to these drugs should not be so difficult. If remote care disappears, so many of us will be pushed back in our progress toward functioning properly. I urge the agency to withdraw the rule, because these medications are crucial for us.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "Getting the medication I need should not be this much of a battle. I have ADHD, and Adderall has genuinely been a game-changer in my life. The condition affects almost every part of my day, and this treatment helps me manage it. Remote appointments have been a lifeline for people like me; if they are eliminated, many of us will be set back on our road to functioning properly. I respectfully ask that the rule be withdrawn, as these medications are vital to us.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "To whom it may concern: I respectfully request withdrawal of this rule. I take Adderall to treat ADHD, a disorder that affects nearly every portion of my day, and the medication has been genuinely transformative in helping me manage it. Access to such treatment should not be so burdensome. Telemedicine has served as an essential lifeline, and eliminating it would cause many of us to regress in our efforts to function properly. These medications are indispensable to us.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "Hello. My ADHD shows up in almost every part of my day, and Adderall is what helps me manage it. It has honestly made a huge difference for me. But it shouldn't be this difficult to get these medications. Telehealth has been our lifeline. If you take it away, so many of us will be set back in trying to function properly. I am asking the agency to withdraw the rule. These medicines are vital for us.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "These medications matter enormously to people like me, so I am asking that this rule be withdrawn. I take Adderall for ADHD, and it has been a real game changer. My disorder affects close to every part of my day, and the medicine helps me manage it. Still, accessing it shouldn't be such a challenge. Telemedicine has been a lifeline, and if it goes away, many of us will be set back on the journey toward functioning properly.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "Speaking as an ADHD patient on Adderall: this medication has honestly changed things for me. It helps me handle a condition that affects almost every part of my day. Yet getting these medications should not be so difficult. For many of us, telemedicine has been a lifeline. Removing it would set so many of us back in our efforts to function properly. Please withdraw the rule. These drugs are vital to us.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "I'll keep this short. I take Adderall for ADHD and it's been life-changing for me. ADHD hits nearly every part of my day, and the medication helps me manage it. Getting it shouldn't be this hard. Telehealth has been a lifeline. Losing it would set back so many of us who are working toward functioning properly. Withdraw the rule, please. We need these medications; they are vital.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "Since I began taking Adderall for my ADHD, it has honestly made a world of difference. This is a disorder that affects almost every aspect of my day, and the medication helps me manage it. I don't think obtaining these medicines should be this hard. Telemedicine has been a lifeline, and if it is taken away, so many of us will lose progress in our journey to function properly. I ask that the rule be withdrawn, because these medications are vital to us.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "Withdrawing this rule is what I am asking for. Medications like Adderall are vital for those of us with ADHD. I take it for my own ADHD, and honestly, it has been a game changer, helping me manage a disorder that affects nearly every part of my day. It should not be this difficult to access these treatments. Telemedicine has been a lifeline, and taking it away would set so many of us back in our journey toward functioning properly.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "My request to the agency is simple: withdraw the rule. Living with ADHD means dealing with a disorder that reaches into nearly every piece of my daily routine. The Adderall I am prescribed for it has truly been a turning point, giving me a way to keep things in check. Yet obtaining these drugs remains far harder than it ought to be. Remote visits have kept many of us afloat, and if that option vanishes, a great many of us will slide backward in our long effort to function as we should. We need these medicines.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "I live with ADHD, a condition that touches nearly every part of my day. Adderall has been a genuine game changer in helping me manage it. Access to these medications should not be so difficult, and telemedicine has been a lifeline for many of us. Should it be taken away, so many of us will be set back in our journey to function properly. I ask the agency to withdraw the rule. These medications are vital to us.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "Good afternoon. For anyone weighing this rule, I want to explain what is at stake for me personally. Without remote prescribing, which has been a real lifeline, plenty of us would be knocked back in our work toward living and functioning properly. I rely on Adderall to treat my ADHD, and it has made a remarkable difference, letting me cope with a condition that shapes close to everything in my day. It should not take so much effort to get these drugs. They are essential for people like us, and I ask that the rule be withdrawn.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "Please reconsider and withdraw this rule. Adderall has been honestly transformative for me as someone with ADHD. The disorder affects nearly every part of my day, and the medication helps me manage it. Getting access to these treatments should not be this much of a struggle. Telemedicine has been a lifeline; without it, so many of us would be set back in our efforts to function properly. These medications are vital for people like us.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "As a person with ADHD who takes Adderall, I want to share how much it has helped. It has honestly been a game changer, letting me manage a disorder that affects nearly everything I do in a day. Access to these medications should not be so hard. Telemedicine has been a lifeline for us, and taking it away would set many of us back in our journey toward functioning properly. I urge withdrawal of the rule, since these medicines are vital to us.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "Dear agency, I'm requesting that you withdraw this rule. My ADHD impacts almost every part of my day, and taking Adderall has honestly been a game changer in managing it. These medications are vital for us, yet getting them shouldn't be this difficult. Telemedicine has been a lifeline. If it is taken away, it will set so many of us back in our journey to function the way we need to.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "Taking Adderall for ADHD has honestly changed the game for me. This disorder shapes almost every part of my day, and the medication helps me keep it manageable. Even so, accessing these medicines should not be such an ordeal. For many of us, telemedicine has been a lifeline, and if it disappears, so many of us will lose ground on the way to functioning properly. I'm asking that the rule be withdrawn. These medications are vital to us.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.675741+00:00"
+}

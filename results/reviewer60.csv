@@ -1,0 +1,7 @@
+model,n,volume_agreement,volume_kappa,disclosure_agreement,disclosure_kappa,category_agreement,category_kappa,j_volume,j_disclosure,j_volume_only,j_neither,h_volume,h_disclosure,h_volume_only,h_neither,entered,left
+llama,12,9,0.25,12,undefined,9,0.25,10,0,10,2,9,0,9,3,1,2
+qwen,12,10,0.657143,12,undefined,10,0.657143,7,0,7,5,7,0,7,5,1,1
+gemini,12,4,-0.066667,11,0.823529,9,0.532468,9,7,3,2,3,8,3,1,1,1
+haiku,24,16,0.076923,19,0.189189,18,0.076923,22,19,4,1,16,22,0,2,0,4
+all,60,39,0.222222,54,0.8,46,0.627329,48,26,24,10,35,30,19,11,3,8
+gemini_haiku,36,20,0.073955,30,0.526316,27,0.333333,31,26,7,3,19,30,3,3,1,5

@@ -1,0 +1,6 @@
+model,n,both_yes,both_no,sonnet_only,human_only,agreement,kappa,sonnet_volume,human_volume,sonnet_disclosure,original,substituted,entered,left
+llama,12,8,1,2,1,0.75,0.25,10,9,0,10,9,1,2
+qwen,12,6,4,1,1,0.83333,0.65714,7,7,0,7,7,1,1
+gemini,12,2,2,7,1,0.33333,-0.06667,9,3,7,3,3,1,1
+haiku,24,15,1,7,1,0.66667,0.07692,22,16,19,4,3,0,1
+all,60,31,8,17,4,0.65,0.22222,48,35,26,24,22,3,5

@@ -1,0 +1,8 @@
+# API keys (read from .env or the shell); never commit them
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/

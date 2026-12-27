@@ -1,0 +1,7 @@
+# Only to reproduce the dropped step 04 NLI calibration (scripts/04_nli.py calibrate).
+# Install with: pip install -r requirements.txt -r requirements-nli.txt
+# The model (pinned revision in resources/config.json, about 0.87 GB) downloads on first use.
+torch>=2.4  # step 04 NLI check (local)
+transformers>=4.45  # step 04 NLI check (local)
+sentencepiece
+protobuf

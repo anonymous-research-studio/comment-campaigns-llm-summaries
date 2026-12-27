@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "campaign-coverage"
+version = "0.0.1"
+description = "Does a position's coverage in an LLM summary of a public-comment docket grow with its number of copies, and does it matter whether the copies are verbatim or paraphrased?"
+requires-python = ">=3.11"
+dependencies = ["anthropic>=2.9", "openai>=3.52", "datasketch>=1.6", "numpy>=2.0", "scipy>=1.11"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

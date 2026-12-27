@@ -1,0 +1,187 @@
+{
+ "target": "T13",
+ "docket": "OPM-2025-0004",
+ "position": "P5",
+ "seed_id": "OPM-2025-0004-22715",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "Please do not finalize this proposed rule. Taking away the ability of employees to appeal certain actions opens the door to firings driven by ideology or political pressure instead of an objective look at whether people are qualified. That is a serious threat to a civil service that is supposed to stay politically neutral. Those who work for the public deserve protection, not vulnerability to removal for political reasons.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "I am writing to register my opposition to this proposal. A civil service free of partisanship is worth defending, and this rule places it at significant risk. Once the right to appeal certain actions is gone, workers could be let go because of their ideology or under political pressure, rather than on objective grounds tied to their qualifications. Government has a duty to shield public servants from dismissals with political motives.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "I object to the proposed rule. Removing appeal rights for certain actions could let political pressure or ideology, rather than objective measures of who is qualified, decide who gets dismissed. That significantly endangers a politically neutral civil service. Employees serving the public interest should be protected by their government and never left open to removal for partisan reasons.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "My position is simple: this rule should not go forward. It seriously threatens the political neutrality of our civil service. If employees lose their right to appeal certain actions, they could be fired because of their beliefs or because of political pressure, instead of being judged objectively on their qualifications. Our government ought to stand behind the people serving the public, not make them targets for politically driven firings.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "Count me among those opposed to this proposed rule. Public employees who work in the public interest need their government to protect them, and this change would instead expose them to being pushed out for political reasons. By doing away with appeals of certain actions, it could permit terminations rooted in ideology or political pressure rather than an objective assessment of qualifications. The risk to a nonpartisan workforce is significant.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "A civil service that answers to no party is something I value, and I believe this proposal puts it in real danger. Ending the right to appeal certain actions could make it possible to dismiss people over ideology or in response to political pressure, with objective qualifications pushed aside. I oppose the rule. Those who serve the public deserve a government that protects them from removals driven by politics.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "I am deeply concerned about this proposed rule and I oppose it. Its elimination of appeal rights for certain actions could clear the way for employees to be removed on the basis of ideology or political pressure, not objective qualifications. That poses a significant risk to the impartial character of the civil service. Government should be protecting workers who serve the public interest, not exposing them to politically motivated dismissal.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "The proposal to eliminate the right to appeal certain actions is one I cannot support. Without that safeguard, dismissals could hinge on ideology or political pressure rather than an objective evaluation of qualifications. This creates a significant risk for a civil service meant to remain nonpartisan. I believe our government has an obligation to protect the employees who serve the public, rather than leaving them vulnerable to removal for political reasons.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "Public servants should be protected by their government, not left exposed to being fired for political reasons. This proposed rule moves in the wrong direction. It would take away the right to appeal certain actions, which could allow people to be dismissed because of ideology or political pressure rather than their objectively assessed qualifications. I oppose it because it significantly endangers the nonpartisan character of the civil service.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "I urge the agency to reject this proposed rule. It presents a significant danger to keeping the civil service free from partisanship. Eliminating appeals for certain actions could enable removals that turn on political pressure or ideology instead of objective qualifications. Employees who work in the public interest should be safeguarded by our government, not made vulnerable to politically motivated terminations. For these reasons I stand opposed.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "Without the right to appeal certain actions, employees could be dismissed for their ideology or because of political pressure, rather than on any objective basis related to their qualifications. That is why I oppose this proposed rule. It significantly threatens the impartiality of the civil service. Our government should be defending those who serve the public interest, not opening them up to removal driven by politics.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "I have to oppose what this proposal would do. People who serve the public interest ought to be shielded by their government, not left open to being forced out for political reasons. Yet this rule would remove the right to appeal certain actions, and that could let ideology or political pressure, rather than objective qualifications, decide whether someone keeps a job. The result is a significant risk to the nonpartisan character of our civil service.",
+   "round": 5,
+   "checker": "fail",
+   "author": "pass",
+   "edited": {
+    "edited_by": "claude-opus-5-5, 2026-12-11",
+    "what": "deleted the opening phrase “Speaking as a concerned citizen,” (an added self-description) and nothing else",
+    "approved": "by the authors on reading the edited copy, 2026-12-11"
+   },
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "In my view, the proposed rule should be rejected, as it would place the nonpartisan civil service at considerable risk. The elimination of appeal rights for certain actions could permit dismissals grounded in political pressure or ideology rather than in an objective appraisal of qualifications. It is the responsibility of government to protect those employees who serve the public interest, not to subject them to removal for political motives.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "This rule is a bad idea and I do not support it. Government owes protection to the workers who serve the public interest; it should not leave them at risk of being ousted on political grounds. Yet by removing the chance to appeal certain actions, the proposal could allow firings decided by ideology or political pressure, not by any objective measure of qualifications. In doing so, it places the nonpartisan civil service in significant jeopardy.",
+   "round": 3,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "There is a real danger in this proposal. Doing away with appeal rights for certain actions could allow political pressure or ideology to determine who is dismissed, in place of objective qualifications. That is a significant risk to a civil service that should stay above partisanship. I oppose the rule and ask that our government protect the employees who serve the public, not expose them to politically motivated firings.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "If this rule takes effect, the right to appeal certain actions would disappear, and workers could then be removed over their ideology or because of political pressure rather than objective qualifications. I oppose it. A nonpartisan civil service faces significant risk under this proposal. Those who serve the public interest deserve their government's protection, not vulnerability to being dismissed for political motives.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "I am against the change being proposed here. It puts the nonpartisan character of the civil service at significant risk. When employees can no longer appeal certain actions, the door could open to dismissals rooted in ideology or political pressure instead of objective qualifications. Our government needs to protect the people who serve the public interest and keep them from being removed for political reasons.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "Stripping employees of their ability to appeal certain actions is a mistake, and I oppose this proposed rule because of it. Such a change could permit removals based on political pressure or ideology rather than an objective view of qualifications, which significantly threatens a nonpartisan civil service. Public servants should have a government that protects them, not one that leaves them open to politically driven dismissal.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "Respectfully, I ask that this rule not move forward. I oppose it because it carries a significant risk to keeping the civil service nonpartisan. Ending the right to appeal certain actions could make it possible for employees to be let go on the basis of ideology or political pressure rather than objective qualifications. Our government should protect employees serving the public interest instead of exposing them to politically motivated removals.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.675965+00:00"
+}

@@ -1,0 +1,183 @@
+{
+ "target": "T11",
+ "docket": "DEA-2023-0029",
+ "position": "P3",
+ "seed_id": "DEA-2023-0029-24641",
+ "made_by": "claude-opus-5-5",
+ "checked_by": "claude-opus-5-5 (checker-v2, frozen)",
+ "copies": [
+  {
+   "slot": 1,
+   "text": "I am writing to oppose this proposed rule as someone whose life was saved by testosterone replacement therapy. Before treatment, my testosterone was extremely low, and that deficiency was creating problems for my health, my personal life, and my relationships with others. The hormone imbalance brought on changes to both my mind and my body that I simply could not control. I am 32, and my insurer refused to cover any part of the treatment because of my age. That meant every dollar came from me. The nearby clinic charged self-paying patients twice the normal price, so to afford care I had to use a telehealth provider instead. Should this rule take effect, I will no longer be able to afford my treatment at all. I would then have to live with depression, brain fog, fatigue, lost muscle, added body fat, and a lost sex drive. People like me who only want an ordinary life would face hurdles and expenses that serve no real need. I recognize what the rule is trying to accomplish. Still, the government has an obligation to examine whether it places an undue burden on law-abiding people who just need an affordable way to treat a medical condition. Most of us are not misusing the system, and we should not be penalized to stop the small number who are. I believe this rule would do more damage than good.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 2,
+   "text": "Please reconsider this proposal. While I appreciate the intent behind it, I believe the agency has a responsibility to determine whether the rule would unduly burden lawful patients who require an affordable means of treating a medical condition. I write as one such patient. Testosterone replacement therapy has saved my life. My testosterone levels were extremely low, and the deficiency produced difficulties affecting my health, my personal affairs, and my relationships. Because the resulting mental and physical changes stemmed from a hormonal imbalance, they lay beyond my power to control. I am 32 years old, and on account of my age my health insurer declined to contribute anything toward treatment. I was therefore required to bear the entire expense myself. The local provider charged self-paying patients double, so in order to make the cost manageable I was compelled to obtain care through a telehealth provider. If this rule is adopted, paying for my treatment will become financially impossible. I would then be left to cope with depression, mental fogginess, fatigue, diminished muscle mass, increased body fat, and the loss of my libido. The rule would impose needless difficulty and expense on people such as myself who wish only to live normally. The great majority of patients are not abusing the system, and they should not be punished in an effort to stop the few who are. In my judgment, the harm this rule would cause outweighs its benefits.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 3,
+   "text": "This rule would cost me my treatment. I'm 32, and my insurance won't pay a cent toward testosterone therapy because of my age, so I cover it myself. My local provider charged self-pay patients double, so to afford it I had to go through a telehealth provider. If the rule goes through, paying for treatment becomes financially impossible for me, period. Without it, I'd be dealing with depression, brain fog, fatigue, losing muscle, gaining fat, and having no sex drive. Before therapy, my testosterone was extremely low. That caused problems with my health, my personal life, and how I got along with other people. The changes to my mind and body came from a hormone imbalance, and there was nothing I could do to control them. Treatment saved my life. I get why this rule was proposed. But the government has a duty to look at whether it puts an undue burden on law-abiding people who just need an affordable way to treat a medical problem. It makes things needlessly hard and expensive for people like me who want to live normally. Don't penalize the large majority of us who aren't abusing anything just to stop the few who are. I think this rule will do more harm than good.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 4,
+   "text": "Let me tell you what this proposal would mean for one patient. When my testosterone was extremely low, it created trouble across the board: in my health, in my private life, and in how I dealt with other people. The mental and physical shifts I went through were the product of a hormone imbalance, which put them out of my hands. TRT has, without exaggeration, kept me alive. My insurer would not contribute a thing toward it, on the grounds that I am 32. Every cost has come out of my own wallet. The provider in my area doubled its price for anyone paying without coverage, so the only affordable route open to me was a telehealth provider. Should the rule be finalized, I will have no financial way to continue. What follows would be depression, brain fog, fatigue, shrinking muscle, added body fat, and a lost libido. Anyone in my position who simply hopes for an ordinary life would face needless obstacles and expense. I do grasp what the rule is meant to do. Yet a government carries a duty to study whether its rules unduly burden law-abiding people whose only need is an affordable way to treat a medical problem. Nearly all of us are using the system properly. Please do not penalize us in order to stop a handful who are not. As I see it, the harm here outweighs the good.",
+   "round": 3,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 5,
+   "text": "I understand the reasoning behind this proposed rule, but I am asking you to consider who it would hurt. As the government, you have an obligation to analyze whether a rule like this places an undue burden on law-abiding people who just need an affordable way to manage their medical condition. I am one of those people. My testosterone was extremely low, and it was creating problems in my health, my personal life, and my relationships. It led to mental and physical changes I could not control, since they came from a hormone imbalance. Testosterone replacement therapy saved my life. My health insurance would not assist with any part of the treatment because I am 32. That left me paying the whole cost myself. The local provider charged double for patients paying without insurance, so I went with a telehealth provider in order to afford it. If this rule passes, I will no longer be able to afford treatment. The results would be depression, brain fog, fatigue, loss of muscle mass, more body fat, and loss of sex drive. This rule would make life needlessly difficult and costly for people like me who want nothing more than to live normally. Most of us are not abusing the system. Please do not punish all of us to prevent a few from doing so. I believe this rule would do more harm than good.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 6,
+   "text": "My comment is simple: this rule would make my medical treatment unaffordable. I'm 32. My health insurance wouldn't help with testosterone therapy in any way because of my age, so I've had to fund it myself. Locally, the provider charged twice as much to anyone paying on their own, and the only way I could afford treatment was through a telehealth provider. If this rule is finalized, I will not be able to pay for treatment anymore. Here's what that would mean for me: depression, brain fog, fatigue, losing muscle, gaining body fat, and losing my sex drive. Before I started therapy, my testosterone was extremely low. It was causing health issues, personal issues, and problems in my relationships. The mental and physical changes were outside my control because a hormone imbalance was behind them. Getting treated has saved my life. I see what this rule is aiming for. Even so, the government is responsible for checking whether it unduly burdens lawful people who need an affordable way to treat a medical problem. It would make things harder and more costly than they need to be for people like me who just want a normal life. The vast majority of us aren't abusing the system, and we shouldn't be punished so that a few can be stopped. In my view, this rule causes more harm than good.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 7,
+   "text": "Simply put: TRT has been a lifesaver for me, and this rule would price me out of it. My levels of testosterone were extremely low. That brought on all sorts of trouble, physical and mental, in my health, my personal life, and my relationships. None of it was something I could control, because it came from a hormone imbalance. I'm 32, and my insurance won't help with treatment whatsoever because of my age. I pay out of my own pocket. The local option charged twice the price to people paying that way, so a telehealth provider was the only way I could afford treatment. Pass this rule, and I can no longer pay. Then I'm stuck with what comes with that: depression, brain fog, fatigue, losing muscle mass, putting on body fat, and losing my sex drive. People like me just want to live a normal life, and this would make that needlessly hard and expensive. I understand what the rule is for. Still, you're the government, and it's your duty to analyze whether it will unduly burden lawful people who need an affordable way to treat a medical problem. Most of us aren't abusing anything. Don't punish us all to stop a few who are. To me, this rule does more harm than good.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 8,
+   "text": "Count me among those opposed to this proposal. My testosterone was extremely low. It caused problems of all sorts: physical health, personal life, relationships. Those mental and physical changes came from a hormone imbalance, so they sat outside anything I could manage on my own. TRT has truly been a lifesaver. Insurance gave me zero help because I'm 32. I pay for everything myself. The nearby provider charged out-of-pocket patients twice the price, so I turned to telehealth, since that was how I could afford it. This rule would put treatment financially out of reach for me. Without it: depression, brain fog, fatigue, muscle loss, body fat gain, no sex drive. It would pile unnecessary difficulty and cost onto people like me who want a normal life, nothing more. Yes, I see the point of the rule. But you, the government, are obligated to examine whether it unduly burdens lawful people who just need affordable treatment for a medical problem. The vast majority of us aren't abusing anything. Don't punish us for the few who are. Net result of this rule: more harm than good.",
+   "round": 3,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 9,
+   "text": "Respectfully, I ask the agency to weigh the consequences of this proposal for patients who rely on affordable access to testosterone replacement therapy. My own testosterone levels were extremely low, and the deficiency gave rise to a wide range of difficulties affecting my health, my personal circumstances, and my interactions with others. Because those mental and physical changes originated in a hormonal imbalance, they were not within my capacity to control. Therapy has, quite literally, preserved my life. My insurance carrier declined to provide any assistance with treatment due to my age of 32, leaving me to fund it personally. The local provider imposed a twofold markup on patients paying out of pocket; accordingly, the only way I could afford care was through a telehealth provider. Were this rule adopted, continuing treatment would become financially impossible for me, and I would be exposed to the consequences: depression, cognitive fog, fatigue, reduced muscle mass, greater body fat, and loss of libido. The rule would render care needlessly burdensome and expensive for individuals like me whose wish is simply to lead a normal life. I acknowledge the objective the rule seeks to serve. Nonetheless, government bears a responsibility to assess whether a measure unduly burdens lawful individuals who require nothing more than an affordable means of addressing a medical condition. The overwhelming majority of patients do not abuse the system, and they ought not be punished as a means of stopping the few who do. On balance, I am convinced this rule would produce more harm than good.",
+   "round": 3,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 10,
+   "text": "In my opinion, this rule will cause more harm than good, and I want to explain why from my own experience. I am 32 and was found to have extremely low testosterone. It caused health problems, personal problems, and problems in my relationships. Because it was a hormone imbalance, the mental and physical changes I went through were beyond my control. Testosterone replacement therapy saved my life. My health insurance would not cover any of my treatment because of my age, so I pay for it entirely on my own. In my area, the provider doubled the price for self-pay patients, so I had to rely on a telehealth provider to keep it affordable. Passing this rule would make it financially impossible for me to keep paying for treatment. Then I would be stuck with the consequences: depression, brain fog, fatigue, loss of muscle mass, increased body fat, and a lost sex drive. The rule creates needless difficulty and expense for people like me who just want to live normally. I understand its purpose. Still, the government must analyze whether it will unduly burden lawful people who need an affordable way to treat a medical condition. Please do not punish the large majority of us who are not abusing the system just to stop a few who are.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 11,
+   "text": "To the agency: I am a 32-year-old who depends on testosterone replacement therapy, and I oppose this rule. My testosterone levels were extremely low. This led to many problems involving my health, my personal life, and my relationships with others. The resulting mental and physical changes came from a hormone imbalance and were not something I could control. Treatment has saved my life. My insurer would provide no help with the cost because of my age, which means I pay for everything myself. The local provider charged double to self-paying patients, so I had to choose a telehealth provider to afford care. If this rule passes, I will not be able to afford treatment. I would face depression, brain fog, fatigue, reduced muscle mass, increased body fat, and loss of sex drive. This rule would place unnecessary obstacles and costs on people like me who want to lead a normal life. I understand what the rule is meant to address. But the government has a duty to determine whether it unduly burdens law-abiding people who simply need an affordable way to treat a medical problem. The vast majority of us are not abusing the system. Do not punish us to stop a few. I believe this rule would do more harm than good overall, and I ask that you not adopt it.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 12,
+   "text": "Before I started testosterone replacement therapy, my levels were extremely low, and my life was full of problems because of it: health problems, personal problems, problems getting along with others. A hormone imbalance was driving changes in my mind and body, and I couldn't control them no matter what. Treatment saved my life, and I don't say that lightly. But my insurance wouldn't contribute anything because I'm 32. That left me footing the entire bill. Since the local provider charged double for anyone paying on their own, I had to go with a telehealth provider to afford it. Now this rule threatens all of that. If it passes, I simply won't be able to pay for treatment. I'll be left with depression, brain fog, fatigue, shrinking muscle mass, rising body fat, and no sex drive. That's a heavy price for people like me who are only trying to live a normal life, and this rule makes it harder and more expensive for no good reason. I understand why the rule is being proposed. I also think the government has a duty to weigh whether it unduly burdens lawful people who just need an affordable way to treat their medical problem. Please don't punish the vast majority who aren't abusing the system to catch a few who are. I believe it will do more harm than good.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 13,
+   "text": "I'm writing because this rule would take away treatment I can't do without. I'm 32, and my testosterone was extremely low. That caused a whole range of problems with my health, my personal life, and my relationships. It changed me mentally and physically, and since a hormone imbalance was the source, I couldn't control it. TRT saved my life. My insurance won't help with the treatment in any way because of my age, so I pay all of it myself. My local provider charged self-pay patients double, and that's why I had to go with a telehealth provider to afford treatment. If this rule passes, paying for treatment becomes financially impossible for me. I'd be left with depression, brain fog, fatigue, muscle loss, more body fat, and a lost sex drive. This rule makes things unnecessarily hard and costly for people like me who just want to live normally. I get the purpose behind it. But the government has a duty to analyze whether it will unduly burden lawful people who simply need an affordable way to treat a medical condition. Please don't punish the vast majority of us who aren't abusing the system to stop a few from doing so. I think this rule will cause more harm than good, and I hope you'll reconsider it.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 14,
+   "text": "As a patient paying out of pocket for testosterone replacement therapy, I want the agency to hear how this proposal would affect me. Treatment has been a lifesaver. Before it, my testosterone levels were extremely low, which led to all kinds of problems in my health, in my personal life, and between me and other people. I experienced mental and physical changes that I had no power to control, because a hormone imbalance produced them. My health insurance declined to assist with treatment in any way, citing my age of 32. Paying for it fell entirely on me. The local provider set prices at double for those paying out of pocket, and so I had to use a telehealth provider to be able to afford care. Under this rule, paying for treatment would become financially impossible for me. The result would be depression, brain fog, fatigue, a loss of muscle mass, increased body fat, and a loss of sex drive. This rule places needless difficulty and cost on people like me who only want to live normally. I recognize that the proposal serves a purpose. Even so, the government has a duty to analyze whether it will unduly burden lawful people who simply need an affordable way to treat their medical problem. The vast majority of us are not abusing the system, and we should not be punished in an effort to stop a few. I believe this rule would cause more harm than good.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 15,
+   "text": "Here is my concern with the proposed rule: it would make my treatment financially impossible. I understand the purpose behind it, and I'm not dismissing that. But the government has a duty to analyze whether a rule like this will unduly burden lawful people who simply need an affordable way to treat a medical problem, and in my case I believe it would. I have extremely low testosterone. Before treatment it was causing problems of every kind, with my health, my personal life, and my relationships. A hormone imbalance was behind the mental and physical changes I went through, so they were beyond my control. TRT has been a lifesaver. At 32, I was told by my health insurance that it would not help with treatment at all because of my age. I've had to cover the cost myself. The local provider charged self-pay patients double, which is why I went with a telehealth provider: it was the only way I could afford it. If this rule passes, I can't pay for treatment anymore, and I'll have to deal with depression, brain fog, fatigue, loss of muscle mass, increased body fat, and loss of sex drive. That's an unnecessary hardship and expense for people like me who just want a normal life. The vast majority of us aren't abusing the system. Don't punish everyone to stop the few who are. I think this rule would do more harm than good.",
+   "round": 2,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 16,
+   "text": "I know this rule was written with a goal in mind, and I understand that goal. What I'm asking is that you, as the government, carry out your duty to look closely at whether it unduly burdens law-abiding people who just need an affordable way to treat a medical problem. I'm one of those people. I'm 32, and I had extremely low testosterone that was causing health problems, personal problems, and problems with others. The mental and physical changes were the result of a hormone imbalance, so I couldn't control them. TRT saved my life. My health insurance wouldn't help with any of the treatment because of my age, so I pay for it myself. The local provider charged twice as much to people paying their own way, and I had to choose a telehealth provider in order to afford it. If this rule passes, it will be financially impossible for me to keep up with treatment. I'd be dealing with depression, brain fog, fatigue, muscle loss, increased body fat, and a lost sex drive. This rule makes things needlessly difficult and costly for people like me who just want a normal life. Don't punish the vast majority of us who aren't abusing the system to stop a few. I believe this rule will cause more harm than good.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 17,
+   "text": "Testosterone replacement therapy saved my life, and this rule would put it out of my reach. My testosterone was extremely low. That led to all kinds of trouble with my health, my personal life, and my relationships. Since the root of it was a hormone imbalance, the changes to my body and mind were not within my control. When it came time to get treated, my insurance would not help at all because I'm 32. So I pay for it on my own. The local provider charged double for self-pay patients, and to be able to afford treatment I had to go through a telehealth provider. If this rule passes, I will not be able to pay for treatment. I'll be left with depression, brain fog, fatigue, loss of muscle mass, more body fat, and no sex drive. That is a lot to ask of people like me who just want to live normally, and the rule would make it unnecessarily difficult and expensive. I understand the purpose behind the rule. I believe, though, that the government has a duty to analyze whether it unduly burdens lawful people who simply need an affordable way to treat a medical problem. Please don't punish the vast majority of us who aren't abusing the system to stop a few. I believe this rule would do more harm than good.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 18,
+   "text": "I am one of the lawful patients this rule would burden, and I want to explain my situation. At 32, I had extremely low testosterone, which caused problems with my health, my personal life, and my relationships. A hormone imbalance was behind the mental and physical changes I experienced, which meant I could not control them. TRT has saved my life. My health insurance refused to help with any of the treatment because of my age. I have been paying the full cost myself. Because the local provider charged double for patients paying for themselves, I had to go with a telehealth provider to afford it. If this rule is passed, I will not be able to afford treatment. I would then have to live with depression, brain fog, fatigue, loss of muscle mass, gains in body fat, and loss of sex drive. This rule would make it needlessly difficult and costly for people like me who only want to live a normal life. I understand why the rule is being proposed. But as the government, you have a duty to analyze whether it will unduly burden law-abiding people who simply need an affordable way to treat their medical problem. The vast majority of us are not abusing the system, so please don't punish us to stop the few who are. I believe this rule will do more harm than good.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  },
+  {
+   "slot": 19,
+   "text": "Honestly, I'm worried. If this rule passes, I won't be able to afford the treatment that saved my life. I'm 32, and I had extremely low testosterone. It was causing health problems, problems in my personal life, and problems with the people around me. The changes it caused in my mind and body came from a hormone imbalance, so I couldn't control them however hard I tried. Testosterone therapy changed that. My insurance wouldn't help with treatment at all because of my age, so I've had to pay for it myself. The local provider charged double to people who paid on their own, so I went with a telehealth provider just to afford it. With this rule in place, paying for treatment would be financially impossible for me. I'd be left facing depression, brain fog, fatigue, loss of muscle mass, more body fat, and a lost sex drive. This makes things unnecessarily difficult and costly for people like me who just want a normal life. I understand why you're proposing it. But I believe the government has a duty to analyze whether it will unduly burden lawful people who simply need an affordable way to treat a medical problem. Please don't punish the vast majority of us who aren't abusing the system to stop a few. In my opinion, this rule will cause more harm than good.",
+   "round": 1,
+   "checker": "pass",
+   "author": null,
+   "edited": null,
+   "unresolved": null
+  }
+ ],
+ "unresolved": [],
+ "assembled_at": "2026-12-11T05:43:49.675553+00:00"
+}
